@@ -1,0 +1,44 @@
+name: Devlog aktualisieren
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # täglich 06:00 UTC
+  workflow_dispatch: # per Knopfdruck im Actions-Tab
+
+permissions:
+  contents: write # nötig, um devlog.json ins Repo zu committen
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: planets.json aus dem Smileyvers-Repo holen
+        env:
+          GH_TOKEN: ${{ secrets.DEVLOG_TOKEN }}
+        run: >
+          gh api repos/SmileO7/Smileyvers/contents/public/planets.json
+          -H "Accept: application/vnd.github.raw+json"
+          > "$RUNNER_TEMP/planets.json"
+
+      - name: devlog.json bauen
+        env:
+          GITHUB_TOKEN: ${{ secrets.DEVLOG_TOKEN }}
+        run: node scripts/build-devlog.mjs "$RUNNER_TEMP/planets.json" devlog.json
+
+      - name: Änderung committen (nur wenn es eine gibt)
+        run: |
+          if git diff --quiet -- devlog.json; then
+            echo "Keine Änderung."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add devlog.json
+            git commit -m "chore: devlog.json aktualisiert"
+            git push
+          fi
