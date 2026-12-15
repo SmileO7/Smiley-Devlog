@@ -1,0 +1,809 @@
+{
+  "entries": [
+    {
+      "planet": "devlog",
+      "tag": "fix",
+      "scope": null,
+      "text": "neue devlog.json beim Commit-Check erkennen",
+      "date": "2026-12-15T18:15:33Z"
+    },
+    {
+      "planet": "devlog",
+      "tag": "feat",
+      "scope": null,
+      "text": "Devlog-Skript und GitHub Action",
+      "date": "2026-12-15T18:01:41Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "the improve plans and what is still open",
+      "date": "2026-12-14T12:51:13Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "the approval sheet shows line breaks and the warning",
+      "date": "2026-12-13T21:19:23Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "test",
+      "scope": null,
+      "text": "give the fake Claude run more time in the external-session test",
+      "date": "2026-12-13T21:16:16Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "the approval card shows the whole command",
+      "date": "2026-12-13T21:14:55Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "opening a result file never runs a script",
+      "date": "2026-12-13T21:07:00Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "a broken request no longer ends the server",
+      "date": "2026-12-13T20:59:41Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "a /check skill that proves changes with the real Claude",
+      "date": "2026-12-13T20:38:35Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "the undo confirmation survives the cards being redrawn",
+      "date": "2026-12-13T15:48:29Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "a changes tab in the right-hand window",
+      "date": "2026-12-13T15:01:16Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "token breakdown for session and week",
+      "date": "2026-12-13T14:54:57Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "a usage tab in the right-hand window",
+      "date": "2026-12-13T14:39:18Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "add the token breakdown to design and plan",
+      "date": "2026-12-13T14:35:59Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "a tasks tab in the right-hand window",
+      "date": "2026-12-13T14:31:48Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plan for the four tabs in the right-hand window",
+      "date": "2026-12-13T14:19:32Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "design for four tabs in the right-hand window",
+      "date": "2026-12-13T14:17:48Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "reload the page by itself after a restart, unless there's a draft",
+      "date": "2026-12-13T14:01:42Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "a switchable right-hand window, starting with the context breakdown",
+      "date": "2026-12-13T14:01:35Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "remove the dead \"copy resume command\" button",
+      "date": "2026-12-13T14:01:25Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "a \"Konnektoren\" panel to manage MCP connectors",
+      "date": "2026-12-13T14:00:56Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "move technical detail out of CLAUDE.md into docs/reference/",
+      "date": "2026-12-13T06:49:22Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "show a right-hand panel with the chat's context breakdown by category",
+      "date": "2026-12-13T06:49:16Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "read /usage output that now has a remaining-time part",
+      "date": "2026-12-13T03:22:15Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "keep the chat header pinned to the top in long chats",
+      "date": "2026-12-13T03:22:01Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "export a chat as a readable Markdown file",
+      "date": "2026-12-13T03:03:58Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "hide the page's own scrollbar while a full-screen view is open",
+      "date": "2026-12-13T02:38:27Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "style",
+      "scope": null,
+      "text": "bigger text and bars for context/usage in the chat rail",
+      "date": "2026-12-13T02:32:56Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "always show the reset time for session/week usage under the core",
+      "date": "2026-12-13T02:30:19Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "reset the context bar after a compacted chat instead of keeping the old value",
+      "date": "2026-12-13T02:19:24Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "show Smiley your screen (one picture as an attachment)",
+      "date": "2026-12-13T02:10:29Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "overview of what answers changed, with undo (Git snapshots)",
+      "date": "2026-12-13T01:48:30Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "docs",
+      "scope": "architecture",
+      "text": "add architecture diagram to README and docs",
+      "date": "2026-12-09T20:43:25Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "settings",
+      "text": "compact settings tabs on mobile and keep the active tab in view",
+      "date": "2026-12-09T20:35:03Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "refactor",
+      "scope": "gaming",
+      "text": "drop unused exports of achievement constants and status type",
+      "date": "2026-12-09T20:35:03Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "ui",
+      "text": "loading state on reload buttons, keep feed address on error, disable active session status buttons",
+      "date": "2026-12-09T16:24:19Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "news",
+      "text": "include the Steam wishlist in the news alerts",
+      "date": "2026-12-09T16:20:09Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "docs",
+      "scope": "news",
+      "text": "document feed management, Steam wishlist deals and settings changes",
+      "date": "2026-12-09T16:17:27Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "settings",
+      "text": "add Steam link tab, danger zone and move news notifications to areas",
+      "date": "2026-12-09T16:06:12Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "gaming",
+      "text": "show the wishlist checkbox inline instead of as a wide text field",
+      "date": "2026-12-09T15:51:24Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "news",
+      "text": "show deals as grouped cards in a grid",
+      "date": "2026-12-09T15:48:19Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "news",
+      "text": "show prices for the Steam wishlist in the deals tab",
+      "date": "2026-12-09T15:41:48Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "worker",
+      "text": "add /steam/wishlist and price lookup by Steam app id",
+      "date": "2026-12-09T15:41:47Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "news",
+      "text": "give the gaming manage block its own panel background",
+      "date": "2026-12-09T15:33:17Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "news",
+      "text": "move game assignment into a collapsible block above the gaming news list",
+      "date": "2026-12-09T15:30:59Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "refactor",
+      "scope": "news",
+      "text": "merge feed management and suggestions into one collapsible block",
+      "date": "2026-12-09T15:25:12Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "news",
+      "text": "suggest curated feeds that can be subscribed with one click",
+      "date": "2026-12-09T15:23:33Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "news",
+      "text": "move feed management above the list as a collapsible block",
+      "date": "2026-12-09T15:17:06Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "knowledge",
+      "text": "remove duplicate placeholder option in the card subject select",
+      "date": "2026-12-09T15:06:25Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "news",
+      "text": "limit unread count and mark-all-read to the selected feed",
+      "date": "2026-12-09T15:06:24Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "refactor",
+      "scope": "work",
+      "text": "focusable markdown preview, matching storage look, shared download helper",
+      "date": "2026-12-09T14:12:09Z"
+    },
+    {
+      "planet": "game",
+      "tag": "feat",
+      "scope": "prestige",
+      "text": "Sternbild-Boni und Balance-Pruefung in der CI",
+      "date": "2026-12-09T13:45:41Z"
+    },
+    {
+      "planet": "game",
+      "tag": "feat",
+      "scope": "prestige",
+      "text": "Prestige-Prognose und Ketten-Kauf im Skill-Baum",
+      "date": "2026-12-09T11:47:05Z"
+    },
+    {
+      "planet": "game",
+      "tag": "feat",
+      "scope": "prestige",
+      "text": "Baum-Suche und Navigation",
+      "date": "2026-12-09T11:24:55Z"
+    },
+    {
+      "planet": "game",
+      "tag": "feat",
+      "scope": "prestige",
+      "text": "Wirtschaft auf ca. 4 Wochen fuer den vollen Baum kalibriert",
+      "date": "2026-12-09T11:17:33Z"
+    },
+    {
+      "planet": "game",
+      "tag": "feat",
+      "scope": "test",
+      "text": "Balance-Simulator (npm run balance)",
+      "date": "2026-12-09T10:52:21Z"
+    },
+    {
+      "planet": "game",
+      "tag": "docs",
+      "scope": null,
+      "text": "Prestige-Baum (501 Knoten) und neue Prestige-Kurve dokumentiert",
+      "date": "2026-12-09T10:46:47Z"
+    },
+    {
+      "planet": "game",
+      "tag": "feat",
+      "scope": "prestige",
+      "text": "Wirtschaft an den 500-Knoten-Baum angepasst",
+      "date": "2026-12-09T10:44:43Z"
+    },
+    {
+      "planet": "game",
+      "tag": "feat",
+      "scope": "prestige",
+      "text": "Skill-Baum von 101 auf 501 Knoten erweitert",
+      "date": "2026-12-09T10:40:34Z"
+    },
+    {
+      "planet": "game",
+      "tag": "fix",
+      "scope": "mine",
+      "text": "Diamant-Shop \"Automatisierte Mine\" liefert jetzt Diamanten",
+      "date": "2026-12-09T10:32:54Z"
+    },
+    {
+      "planet": "game",
+      "tag": "refactor",
+      "scope": null,
+      "text": "Dateien nach Funktionsbereichen gruppiert (core, ui, systems/<Bereich>)",
+      "date": "2026-12-09T10:14:28Z"
+    },
+    {
+      "planet": "game",
+      "tag": "refactor",
+      "scope": null,
+      "text": "Utils aufgeteilt in format.ts, OfflineSystem und GameLoopSystem",
+      "date": "2026-12-09T10:09:46Z"
+    },
+    {
+      "planet": "game",
+      "tag": "refactor",
+      "scope": "prestige",
+      "text": "Skill-Baum (Anzeige, Zoom, Tooltips) nach prestige/tree",
+      "date": "2026-12-09T10:06:20Z"
+    },
+    {
+      "planet": "game",
+      "tag": "refactor",
+      "scope": "cloud",
+      "text": "firebase-logic in config, auth, cloudSave und guildAccess aufgeteilt",
+      "date": "2026-12-09T10:02:03Z"
+    },
+    {
+      "planet": "game",
+      "tag": "refactor",
+      "scope": "mine",
+      "text": "Labor, Shop und Museum aus DiamondMine in eigene Dateien",
+      "date": "2026-12-09T09:59:08Z"
+    },
+    {
+      "planet": "game",
+      "tag": "refactor",
+      "scope": "guild",
+      "text": "Mitglieder-Sync und -Liste aus ChatSystem nach guild/members",
+      "date": "2026-12-09T09:56:02Z"
+    },
+    {
+      "planet": "game",
+      "tag": "refactor",
+      "scope": null,
+      "text": "js/ nach src/ umbenannt, firebase-logic nach src/cloud/",
+      "date": "2026-12-09T09:52:24Z"
+    },
+    {
+      "planet": "game",
+      "tag": "refactor",
+      "scope": "firebase",
+      "text": "Konfiguration aus Umgebungsvariablen statt config.js",
+      "date": "2026-12-09T09:22:54Z"
+    },
+    {
+      "planet": "game",
+      "tag": "feat",
+      "scope": "firebase",
+      "text": "anonyme Anmeldung, Regel-Dateien, bereinigte Gildennamen",
+      "date": "2026-12-09T09:08:31Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "work",
+      "text": "keep long task titles inside the storage editor",
+      "date": "2026-12-08T23:17:13Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "work",
+      "text": "clearer preview toggle, wrapping dialog footer, safer download names",
+      "date": "2026-12-08T20:33:38Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "work",
+      "text": "add markdown preview and download to text files",
+      "date": "2026-12-08T20:27:47Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "refactor",
+      "scope": "knowledge",
+      "text": "move markdown view to shared ui",
+      "date": "2026-12-08T20:23:58Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "work",
+      "text": "add text file name and download helpers",
+      "date": "2026-12-08T20:22:53Z"
+    },
+    {
+      "planet": "game",
+      "tag": "fix",
+      "scope": null,
+      "text": "cloud save no longer sends undefined fields (Firestore rejects them)",
+      "date": "2026-12-08T09:53:33Z"
+    },
+    {
+      "planet": "game",
+      "tag": "refactor",
+      "scope": null,
+      "text": "move cloud save script from index.html into CloudSaveSystem",
+      "date": "2026-12-08T09:50:21Z"
+    },
+    {
+      "planet": "game",
+      "tag": "fix",
+      "scope": null,
+      "text": "pay offline earnings on startup",
+      "date": "2026-12-08T08:47:46Z"
+    },
+    {
+      "planet": "game",
+      "tag": "fix",
+      "scope": null,
+      "text": "apply bonuses after loading a save; prestige reset keeps base click power",
+      "date": "2026-12-08T08:40:59Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": "web",
+      "text": "unified navigation for scanner and tracker",
+      "date": "2026-12-05T19:05:40Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": "web",
+      "text": "merge builds library and personal builds",
+      "date": "2026-12-05T19:05:12Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": "web",
+      "text": "move tracker sessions, runs, drops and dashboard pages",
+      "date": "2026-12-05T19:04:31Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": "web",
+      "text": "tracker route group with scoped styles and landing page",
+      "date": "2026-12-05T19:03:38Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": "web",
+      "text": "lazy Firebase layer, session API and tracker proxy",
+      "date": "2026-12-05T19:02:18Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "test",
+      "scope": "rules",
+      "text": "align Firestore rules tests with users/{uid} layout; move Firebase config to repo root",
+      "date": "2026-12-05T19:01:02Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": "shared",
+      "text": "tracker domain types and normalizeRarity",
+      "date": "2026-12-05T19:00:24Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "docs",
+      "scope": null,
+      "text": "Phase 2 plan for folding companion into web",
+      "date": "2026-12-05T18:58:42Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "fix",
+      "scope": "companion",
+      "text": "declare missing firebase-admin dependency",
+      "date": "2026-12-05T18:51:18Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "docs",
+      "scope": null,
+      "text": "add companion scripts and README entry",
+      "date": "2026-12-05T18:50:24Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "docs",
+      "scope": null,
+      "text": "design and plan for merging d3-companion",
+      "date": "2026-12-05T18:46:36Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "chronik",
+      "text": "accept slow/fast device clocks, log task and project edits",
+      "date": "2026-12-05T18:06:19Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "docs",
+      "scope": "chronik",
+      "text": "document activity log",
+      "date": "2026-12-05T18:00:43Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "chronik",
+      "text": "log gaming, knowledge and library activity",
+      "date": "2026-12-05T18:00:06Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "chronik",
+      "text": "log work activity",
+      "date": "2026-12-05T17:57:38Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "chronik",
+      "text": "add chronik page and navigation",
+      "date": "2026-12-05T17:55:13Z"
+    },
+    {
+      "planet": "game",
+      "tag": "feat",
+      "scope": "Smileyvers",
+      "text": "added the script for the introduction into the Smileyvers",
+      "date": "2026-12-05T06:48:11Z"
+    },
+    {
+      "planet": "game",
+      "tag": "refactor",
+      "scope": null,
+      "text": "split SG.ts into ClickSystem, ProgressSystem and UISystem (1348 -> 629 lines)",
+      "date": "2026-12-04T17:09:13Z"
+    },
+    {
+      "planet": "game",
+      "tag": "fix",
+      "scope": null,
+      "text": "mine lab and shop tabs rebuild after a purchase (showed stale levels and buy buttons)",
+      "date": "2026-12-04T17:05:42Z"
+    },
+    {
+      "planet": "game",
+      "tag": "test",
+      "scope": null,
+      "text": "stale-state check for all windows; remove duplicate skill tree button handler",
+      "date": "2026-12-04T16:58:03Z"
+    },
+    {
+      "planet": "game",
+      "tag": "fix",
+      "scope": null,
+      "text": "pet shop lock text names the real upgrade (Süße Begleiter), drop stale ID",
+      "date": "2026-12-04T16:41:41Z"
+    },
+    {
+      "planet": "game",
+      "tag": "fix",
+      "scope": null,
+      "text": "pet shop re-renders on open (stayed locked after buying the license)",
+      "date": "2026-12-04T16:40:15Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": null,
+      "text": "enhance game window detection for Diablo titles with new tests",
+      "date": "2026-10-05T14:23:52Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": null,
+      "text": "enhance digital chest item management with filtering and formatting improvements",
+      "date": "2026-10-05T13:58:06Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": null,
+      "text": "update README and improve helper app configuration for better service management",
+      "date": "2026-10-05T01:44:02Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": null,
+      "text": "improve OCR processing and capture polling logic with new helper functions",
+      "date": "2026-10-05T01:15:56Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": null,
+      "text": "update chest item status handling and normalize status values",
+      "date": "2026-10-05T01:03:07Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": null,
+      "text": "enhance digital chest item management with sorting and status updates",
+      "date": "2026-10-05T00:59:03Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": null,
+      "text": "add achievements page and API integration",
+      "date": "2026-10-05T00:26:26Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": null,
+      "text": "add local-first storage schema for builds and scans",
+      "date": "2026-10-05T00:25:36Z"
+    },
+    {
+      "planet": "d3-companion",
+      "tag": "feat",
+      "scope": null,
+      "text": "persist scans and refine item scoring",
+      "date": "2026-09-27T01:59:12Z"
+    },
+    {
+      "planet": "skyblock-companion",
+      "tag": "feat",
+      "scope": null,
+      "text": "Introduce core modules for content tracking and progress resolution",
+      "date": "2026-07-05T01:22:16Z"
+    },
+    {
+      "planet": "skyblock-companion",
+      "tag": "docs",
+      "scope": null,
+      "text": "added guidelines for the Code AI Claude",
+      "date": "2026-07-04T19:27:42Z"
+    },
+    {
+      "planet": "skyblock-companion",
+      "tag": "docs",
+      "scope": "decisions",
+      "text": "add adr for json content definitions",
+      "date": "2026-07-04T17:37:05Z"
+    },
+    {
+      "planet": "skyblock-companion",
+      "tag": "docs",
+      "scope": null,
+      "text": "added adr for the projektstrukture",
+      "date": "2026-07-04T17:12:22Z"
+    },
+    {
+      "planet": "skyblock-companion",
+      "tag": "docs",
+      "scope": null,
+      "text": "added to the existing project documentations teh first decision",
+      "date": "2026-07-04T17:05:30Z"
+    },
+    {
+      "planet": "skyblock-companion",
+      "tag": "docs",
+      "scope": null,
+      "text": "add initial project and data model documentation",
+      "date": "2026-07-04T17:01:00Z"
+    }
+  ]
+}
