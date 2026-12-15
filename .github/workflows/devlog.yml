@@ -33,7 +33,7 @@ jobs:
 
       - name: Änderung committen (nur wenn es eine gibt)
         run: |
-          if git diff --quiet -- devlog.json; then
+          if [ -z "$(git status --porcelain -- devlog.json)" ]; then
             echo "Keine Änderung."
           else
             git config user.name "github-actions[bot]"
