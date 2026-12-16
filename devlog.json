@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "planet": "lernen",
+      "tag": "doku",
+      "scope": null,
+      "text": "Entwurf auf Firebase umgestellt",
+      "date": "2026-12-16T03:52:26Z"
+    },
+    {
+      "planet": "lernen",
+      "tag": "inhalte",
+      "scope": null,
+      "text": "Themen Datenbanken und Netzwerke (Schule, 45 Aufgaben)",
+      "date": "2026-12-16T02:35:21Z"
+    },
+    {
+      "planet": "devlog",
+      "tag": "docs",
+      "scope": null,
+      "text": "README mit kurzem Kontext zum Devlog",
+      "date": "2026-12-16T00:20:04Z"
+    },
+    {
       "planet": "devlog",
       "tag": "fix",
       "scope": null,
