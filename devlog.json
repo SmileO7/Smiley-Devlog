@@ -1,6 +1,209 @@
 {
   "entries": [
     {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "019-limit-prognose (plan 019)",
+      "date": "2026-12-17T21:32:23Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "forecast when a usage limit runs out at the current pace",
+      "date": "2026-12-17T21:22:21Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "018-zwischenspeicher-hinweis (plan 018)",
+      "date": "2026-12-17T21:10:21Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "hint when a chat's prompt cache has probably expired",
+      "date": "2026-12-17T21:07:20Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "017-lokale-ki-anbinden (plan 017)",
+      "date": "2026-12-17T20:21:06Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "local OpenAI-compatible AI providers next to Claude",
+      "date": "2026-12-17T20:14:17Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "016-freihaendiges-gespraech (plan 016)",
+      "date": "2026-12-17T19:52:45Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "hands-free conversation mode (listen, send, read aloud, listen again)",
+      "date": "2026-12-17T19:52:29Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "chrome-statt-edge",
+      "date": "2026-12-17T19:04:52Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "the app window and the browser tests use Chrome, Edge only as a fallback",
+      "date": "2026-12-17T19:04:26Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "015-suche-text-merken (plan 015)",
+      "date": "2026-12-17T18:55:09Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "perf",
+      "scope": null,
+      "text": "the chat search remembers the text of the chats",
+      "date": "2026-12-17T18:54:49Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "014-chatliste-zwischenspeicher (plan 014)",
+      "date": "2026-12-17T18:52:46Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plans 014 and 015 for the chat list and the chat search",
+      "date": "2026-12-17T18:52:23Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "perf",
+      "scope": null,
+      "text": "the chat list keeps a small summary per chat",
+      "date": "2026-12-17T18:52:23Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "013-liste-fehler",
+      "date": "2026-12-17T18:05:11Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "012-gitignore-defekt",
+      "date": "2026-12-17T18:04:02Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "011-plugin-suche (plan 011)",
+      "date": "2026-12-17T18:03:12Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "010-konnektor-name (plan 010)",
+      "date": "2026-12-17T18:03:02Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "009-zeitplan-loeschen (plan 009)",
+      "date": "2026-12-17T18:02:11Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "a failed plugin or connector list is reported instead of shown as empty",
+      "date": "2026-12-17T17:53:37Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "search and a 50-row limit for the available plugins",
+      "date": "2026-12-17T17:51:35Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "a plugin connector keeps its whole name in the list",
+      "date": "2026-12-17T17:49:01Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "the delete confirmation of a schedule is reset when the form opens",
+      "date": "2026-12-17T17:47:37Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "improve plans 009 to 013 for the areas that were not checked yet",
+      "date": "2026-12-17T16:30:17Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "test",
+      "scope": null,
+      "text": "fewer flaky tests (longer waits, fake Claude writes its record atomically)",
+      "date": "2026-12-17T15:52:19Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "test",
+      "scope": null,
+      "text": "give the changes test 30 seconds for the snapshot under load",
+      "date": "2026-12-17T15:33:29Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plans 004 to 008 and the status of all improve plans",
+      "date": "2026-12-17T15:26:41Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "connector names cannot start with a dash, one shared run() (plan 008)",
+      "date": "2026-12-17T15:24:45Z"
+    },
+    {
       "planet": "lernen",
       "tag": "doku",
       "scope": null,
@@ -34,216 +237,6 @@
       "scope": null,
       "text": "Devlog-Skript und GitHub Action",
       "date": "2026-12-15T18:01:41Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "the improve plans and what is still open",
-      "date": "2026-12-14T12:51:13Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "the approval sheet shows line breaks and the warning",
-      "date": "2026-12-13T21:19:23Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "give the fake Claude run more time in the external-session test",
-      "date": "2026-12-13T21:16:16Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "the approval card shows the whole command",
-      "date": "2026-12-13T21:14:55Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "opening a result file never runs a script",
-      "date": "2026-12-13T21:07:00Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "a broken request no longer ends the server",
-      "date": "2026-12-13T20:59:41Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "a /check skill that proves changes with the real Claude",
-      "date": "2026-12-13T20:38:35Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "the undo confirmation survives the cards being redrawn",
-      "date": "2026-12-13T15:48:29Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "a changes tab in the right-hand window",
-      "date": "2026-12-13T15:01:16Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "token breakdown for session and week",
-      "date": "2026-12-13T14:54:57Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "a usage tab in the right-hand window",
-      "date": "2026-12-13T14:39:18Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "add the token breakdown to design and plan",
-      "date": "2026-12-13T14:35:59Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "a tasks tab in the right-hand window",
-      "date": "2026-12-13T14:31:48Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "plan for the four tabs in the right-hand window",
-      "date": "2026-12-13T14:19:32Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "design for four tabs in the right-hand window",
-      "date": "2026-12-13T14:17:48Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "reload the page by itself after a restart, unless there's a draft",
-      "date": "2026-12-13T14:01:42Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "a switchable right-hand window, starting with the context breakdown",
-      "date": "2026-12-13T14:01:35Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "remove the dead \"copy resume command\" button",
-      "date": "2026-12-13T14:01:25Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "a \"Konnektoren\" panel to manage MCP connectors",
-      "date": "2026-12-13T14:00:56Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "move technical detail out of CLAUDE.md into docs/reference/",
-      "date": "2026-12-13T06:49:22Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "show a right-hand panel with the chat's context breakdown by category",
-      "date": "2026-12-13T06:49:16Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "read /usage output that now has a remaining-time part",
-      "date": "2026-12-13T03:22:15Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "keep the chat header pinned to the top in long chats",
-      "date": "2026-12-13T03:22:01Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "export a chat as a readable Markdown file",
-      "date": "2026-12-13T03:03:58Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "hide the page's own scrollbar while a full-screen view is open",
-      "date": "2026-12-13T02:38:27Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "style",
-      "scope": null,
-      "text": "bigger text and bars for context/usage in the chat rail",
-      "date": "2026-12-13T02:32:56Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "always show the reset time for session/week usage under the core",
-      "date": "2026-12-13T02:30:19Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "reset the context bar after a compacted chat instead of keeping the old value",
-      "date": "2026-12-13T02:19:24Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "show Smiley your screen (one picture as an attachment)",
-      "date": "2026-12-13T02:10:29Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "overview of what answers changed, with undo (Git snapshots)",
-      "date": "2026-12-13T01:48:30Z"
     },
     {
       "planet": "hq",
