@@ -2,206 +2,206 @@
   "entries": [
     {
       "planet": "assistent",
-      "tag": "merge",
+      "tag": "docs",
       "scope": null,
-      "text": "019-limit-prognose (plan 019)",
-      "date": "2026-12-17T21:32:23Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "forecast when a usage limit runs out at the current pace",
-      "date": "2026-12-17T21:22:21Z"
+      "text": "plan 052 merged",
+      "date": "2026-12-20T07:07:40Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "018-zwischenspeicher-hinweis (plan 018)",
-      "date": "2026-12-17T21:10:21Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "hint when a chat's prompt cache has probably expired",
-      "date": "2026-12-17T21:07:20Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "017-lokale-ki-anbinden (plan 017)",
-      "date": "2026-12-17T20:21:06Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "local OpenAI-compatible AI providers next to Claude",
-      "date": "2026-12-17T20:14:17Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "016-freihaendiges-gespraech (plan 016)",
-      "date": "2026-12-17T19:52:45Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "hands-free conversation mode (listen, send, read aloud, listen again)",
-      "date": "2026-12-17T19:52:29Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "chrome-statt-edge",
-      "date": "2026-12-17T19:04:52Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "the app window and the browser tests use Chrome, Edge only as a fallback",
-      "date": "2026-12-17T19:04:26Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "015-suche-text-merken (plan 015)",
-      "date": "2026-12-17T18:55:09Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "perf",
-      "scope": null,
-      "text": "the chat search remembers the text of the chats",
-      "date": "2026-12-17T18:54:49Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "014-chatliste-zwischenspeicher (plan 014)",
-      "date": "2026-12-17T18:52:46Z"
+      "text": "advisor/052-vorschlag-aktualisieren (plan 052)",
+      "date": "2026-12-20T07:07:40Z"
     },
     {
       "planet": "assistent",
       "tag": "docs",
       "scope": null,
-      "text": "plans 014 and 015 for the chat list and the chat search",
-      "date": "2026-12-17T18:52:23Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "perf",
-      "scope": null,
-      "text": "the chat list keeps a small summary per chat",
-      "date": "2026-12-17T18:52:23Z"
+      "text": "plan 054 merged",
+      "date": "2026-12-20T07:03:00Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "013-liste-fehler",
-      "date": "2026-12-17T18:05:11Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "012-gitignore-defekt",
-      "date": "2026-12-17T18:04:02Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "011-plugin-suche (plan 011)",
-      "date": "2026-12-17T18:03:12Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "010-konnektor-name (plan 010)",
-      "date": "2026-12-17T18:03:02Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "009-zeitplan-loeschen (plan 009)",
-      "date": "2026-12-17T18:02:11Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "a failed plugin or connector list is reported instead of shown as empty",
-      "date": "2026-12-17T17:53:37Z"
+      "text": "advisor/054-fetch-durchreichen (plan 054)",
+      "date": "2026-12-20T07:03:00Z"
     },
     {
       "planet": "assistent",
       "tag": "feat",
       "scope": null,
-      "text": "search and a 50-row limit for the available plugins",
-      "date": "2026-12-17T17:51:35Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "a plugin connector keeps its whole name in the list",
-      "date": "2026-12-17T17:49:01Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "the delete confirmation of a schedule is reset when the form opens",
-      "date": "2026-12-17T17:47:37Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "improve plans 009 to 013 for the areas that were not checked yet",
-      "date": "2026-12-17T16:30:17Z"
+      "text": "show how far main has moved on and bring a built proposal up to date",
+      "date": "2026-12-20T07:02:31Z"
     },
     {
       "planet": "assistent",
       "tag": "test",
       "scope": null,
-      "text": "fewer flaky tests (longer waits, fake Claude writes its record atomically)",
-      "date": "2026-12-17T15:52:19Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "give the changes test 30 seconds for the snapshot under load",
-      "date": "2026-12-17T15:33:29Z"
+      "text": "browser tests with a fetch stand-in pass other requests on to the real fetch",
+      "date": "2026-12-20T07:01:19Z"
     },
     {
       "planet": "assistent",
       "tag": "docs",
       "scope": null,
-      "text": "plans 004 to 008 and the status of all improve plans",
-      "date": "2026-12-17T15:26:41Z"
+      "text": "plan 051 (retest red proposals), merged; plan 054",
+      "date": "2026-12-20T06:56:05Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "connector names cannot start with a dash, one shared run() (plan 008)",
-      "date": "2026-12-17T15:24:45Z"
+      "text": "advisor/051-tests-wiederholen (plan 051)",
+      "date": "2026-12-20T06:56:04Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "test",
+      "scope": null,
+      "text": "the browser test of the retest button passes other requests on to the real fetch",
+      "date": "2026-12-20T06:06:22Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plans 051-053 (self-improvement round), 053 merged",
+      "date": "2026-12-20T06:03:30Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "advisor/053-runde-kennt-vorschlaege (plan 053)",
+      "date": "2026-12-20T06:03:28Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "run the tests of a built proposal again and show which ones failed",
+      "date": "2026-12-20T05:54:24Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "the improvement round knows the proposals that already exist",
+      "date": "2026-12-20T05:50:48Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plan 050 (restart hint), merged",
+      "date": "2026-12-20T05:36:25Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "advisor/050-neustart-hinweis (plan 050)",
+      "date": "2026-12-20T05:36:24Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "show \"restart needed\" only while the server is older than the adoption",
+      "date": "2026-12-20T05:33:09Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plan 049 (restart feedback), merged",
+      "date": "2026-12-20T05:22:51Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "advisor/049-neustart-rueckmeldung (plan 049)",
+      "date": "2026-12-20T05:22:50Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "the restart button tells when the restart does not work",
+      "date": "2026-12-20T05:14:53Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plan 048 (restart button), merged",
+      "date": "2026-12-20T05:06:50Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "advisor/048-neustart-knopf (plan 048)",
+      "date": "2026-12-20T05:06:49Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "restart button uses post() helper",
+      "date": "2026-12-20T05:05:02Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "restart the server from the dashboard",
+      "date": "2026-12-20T05:01:50Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "auto-e165c891-gleiche-fehler-im-protokoll-zu (vorschlag e165c891)",
+      "date": "2026-12-20T04:55:18Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plan 047 (ignore worktrees folder), merged",
+      "date": "2026-12-20T04:54:56Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "advisor/047-gitignore-worktrees (plan 047)",
+      "date": "2026-12-20T04:54:56Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Gleiche Fehler im Protokoll zusammenfassen (vorschlag e165c891)",
+      "date": "2026-12-20T04:20:02Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plan 046 (test folders), merged",
+      "date": "2026-12-20T04:14:36Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "advisor/046-tests-unterordner (plan 046)",
+      "date": "2026-12-20T04:14:35Z"
     },
     {
       "planet": "lernen",
