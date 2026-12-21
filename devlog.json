@@ -2,206 +2,164 @@
   "entries": [
     {
       "planet": "assistent",
-      "tag": "docs",
+      "tag": "test",
       "scope": null,
-      "text": "plan 052 merged",
-      "date": "2026-12-20T07:07:40Z"
+      "text": "optional coverage of the page modules in the browser tests (npm run coverage:browser)",
+      "date": "2026-12-21T05:05:49Z"
     },
     {
       "planet": "assistent",
-      "tag": "merge",
+      "tag": "fix",
       "scope": null,
-      "text": "advisor/052-vorschlag-aktualisieren (plan 052)",
-      "date": "2026-12-20T07:07:40Z"
+      "text": "a deleted own skill stays out of the lists even if an earlier run reports it later",
+      "date": "2026-12-21T04:51:45Z"
     },
     {
       "planet": "assistent",
-      "tag": "docs",
+      "tag": "fix",
       "scope": null,
-      "text": "plan 054 merged",
-      "date": "2026-12-20T07:03:00Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "advisor/054-fetch-durchreichen (plan 054)",
-      "date": "2026-12-20T07:03:00Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "show how far main has moved on and bring a built proposal up to date",
-      "date": "2026-12-20T07:02:31Z"
+      "text": "the page learns the server's start number from index.html, so the restart banner cannot be missed",
+      "date": "2026-12-21T04:46:37Z"
     },
     {
       "planet": "assistent",
       "tag": "test",
       "scope": null,
-      "text": "browser tests with a fetch stand-in pass other requests on to the real fetch",
-      "date": "2026-12-20T07:01:19Z"
+      "text": "the restart-note test waits for the page's first proposals answer before it replaces fetch",
+      "date": "2026-12-21T04:26:05Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "the stop hook runs only the fast tests, limited to 3 files at a time",
+      "date": "2026-12-21T04:19:22Z"
     },
     {
       "planet": "assistent",
       "tag": "docs",
       "scope": null,
-      "text": "plan 051 (retest red proposals), merged; plan 054",
-      "date": "2026-12-20T06:56:05Z"
+      "text": "plans 055-060 from the improve audit (stop hook, test race, line endings, restart banner, deleted skill, browser coverage)",
+      "date": "2026-12-21T03:52:19Z"
     },
     {
       "planet": "assistent",
-      "tag": "merge",
+      "tag": "style",
       "scope": null,
-      "text": "advisor/051-tests-wiederholen (plan 051)",
-      "date": "2026-12-20T06:56:04Z"
+      "text": "let and const instead of var in the page modules; the linter forbids var",
+      "date": "2026-12-21T02:59:13Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "wishlist - hands-free conversation exists, the repository is private",
+      "date": "2026-12-21T02:25:48Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "ci",
+      "scope": null,
+      "text": "drop the linux job, the project runs on Windows for now",
+      "date": "2026-12-21T02:08:27Z"
     },
     {
       "planet": "assistent",
       "tag": "test",
       "scope": null,
-      "text": "the browser test of the retest button passes other requests on to the real fetch",
-      "date": "2026-12-20T06:06:22Z"
+      "text": "temp folders the tests make are removed when the test process ends",
+      "date": "2026-12-21T01:22:49Z"
     },
     {
       "planet": "assistent",
-      "tag": "docs",
+      "tag": "test",
       "scope": null,
-      "text": "plans 051-053 (self-improvement round), 053 merged",
-      "date": "2026-12-20T06:03:30Z"
+      "text": "two tests check their Windows-only assumption only on Windows; the linux CI job counts",
+      "date": "2026-12-21T00:40:00Z"
     },
     {
       "planet": "assistent",
-      "tag": "merge",
+      "tag": "ci",
       "scope": null,
-      "text": "advisor/053-runde-kennt-vorschlaege (plan 053)",
-      "date": "2026-12-20T06:03:28Z"
+      "text": "a linux job runs the tests without the browser ones, to measure what is tied to Windows",
+      "date": "2026-12-20T23:55:29Z"
     },
     {
       "planet": "assistent",
-      "tag": "feat",
+      "tag": "test",
       "scope": null,
-      "text": "run the tests of a built proposal again and show which ones failed",
-      "date": "2026-12-20T05:54:24Z"
+      "text": "the deleted-skill test waits for the run's init event instead of a fixed 600 ms",
+      "date": "2026-12-20T23:44:07Z"
     },
     {
       "planet": "assistent",
-      "tag": "fix",
+      "tag": "test",
       "scope": null,
-      "text": "the improvement round knows the proposals that already exist",
-      "date": "2026-12-20T05:50:48Z"
+      "text": "vorschlag-aktualisieren waits for the page's own first load before stubbing fetch",
+      "date": "2026-12-20T23:32:40Z"
     },
     {
       "planet": "assistent",
-      "tag": "docs",
+      "tag": "test",
       "scope": null,
-      "text": "plan 050 (restart hint), merged",
-      "date": "2026-12-20T05:36:25Z"
+      "text": "e2e-verzweigen waits up to 30 s for the chat to show on a slow runner",
+      "date": "2026-12-20T23:21:54Z"
     },
     {
       "planet": "assistent",
-      "tag": "merge",
+      "tag": "test",
       "scope": null,
-      "text": "advisor/050-neustart-hinweis (plan 050)",
-      "date": "2026-12-20T05:36:24Z"
+      "text": "stale-banner test waits for the first /state answer before the server stops",
+      "date": "2026-12-20T22:57:43Z"
     },
     {
       "planet": "assistent",
-      "tag": "fix",
+      "tag": "test",
       "scope": null,
-      "text": "show \"restart needed\" only while the server is older than the adoption",
-      "date": "2026-12-20T05:33:09Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "plan 049 (restart feedback), merged",
-      "date": "2026-12-20T05:22:51Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "advisor/049-neustart-rueckmeldung (plan 049)",
-      "date": "2026-12-20T05:22:50Z"
+      "text": "e2e-changes clicks the card in the step in which it finds the button",
+      "date": "2026-12-20T20:59:33Z"
     },
     {
       "planet": "assistent",
       "tag": "fix",
       "scope": null,
-      "text": "the restart button tells when the restart does not work",
-      "date": "2026-12-20T05:14:53Z"
+      "text": "the run log keeps a broken file as .defekt and writes through a temp file",
+      "date": "2026-12-20T20:45:28Z"
     },
     {
       "planet": "assistent",
       "tag": "docs",
       "scope": null,
-      "text": "plan 048 (restart button), merged",
-      "date": "2026-12-20T05:06:50Z"
+      "text": "README with start, development commands and folder overview",
+      "date": "2026-12-20T20:05:52Z"
     },
     {
       "planet": "assistent",
-      "tag": "merge",
+      "tag": "test",
       "scope": null,
-      "text": "advisor/048-neustart-knopf (plan 048)",
-      "date": "2026-12-20T05:06:49Z"
+      "text": "the changes tab test waits up to 30 s for the diff",
+      "date": "2026-12-20T19:21:42Z"
     },
     {
       "planet": "assistent",
-      "tag": "fix",
+      "tag": "test",
       "scope": null,
-      "text": "restart button uses post() helper",
-      "date": "2026-12-20T05:05:02Z"
+      "text": "tests-wiederholen waits for the page's own first load before stubbing fetch",
+      "date": "2026-12-20T19:12:28Z"
     },
     {
       "planet": "assistent",
-      "tag": "feat",
+      "tag": "test",
       "scope": null,
-      "text": "restart the server from the dashboard",
-      "date": "2026-12-20T05:01:50Z"
+      "text": "the tasks tab test waits up to 20 s for the live answer",
+      "date": "2026-12-20T19:07:59Z"
     },
     {
       "planet": "assistent",
-      "tag": "merge",
+      "tag": "test",
       "scope": null,
-      "text": "auto-e165c891-gleiche-fehler-im-protokoll-zu (vorschlag e165c891)",
-      "date": "2026-12-20T04:55:18Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "plan 047 (ignore worktrees folder), merged",
-      "date": "2026-12-20T04:54:56Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "advisor/047-gitignore-worktrees (plan 047)",
-      "date": "2026-12-20T04:54:56Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Gleiche Fehler im Protokoll zusammenfassen (vorschlag e165c891)",
-      "date": "2026-12-20T04:20:02Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "plan 046 (test folders), merged",
-      "date": "2026-12-20T04:14:36Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "advisor/046-tests-unterordner (plan 046)",
-      "date": "2026-12-20T04:14:35Z"
+      "text": "e2e-proposals no longer fails when Windows keeps the temp folder locked",
+      "date": "2026-12-20T18:54:37Z"
     },
     {
       "planet": "lernen",
