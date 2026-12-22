@@ -2,6 +2,55 @@
   "entries": [
     {
       "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "the profile page is split into five tabs (Aussehen, Chat, Sprache, Andere KIs, System)",
+      "date": "2026-12-21T18:33:02Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "the profile page looks consistent (pill buttons, no fixed page buttons on top, checkboxes before their text)",
+      "date": "2026-12-21T17:51:34Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "test",
+      "scope": null,
+      "text": "the profile is tested in a real browser (settings kept in the file, reset, attachment days, clearing the error log)",
+      "date": "2026-12-21T17:26:34Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plans 061 (profile refresh, done) and 062 (profile behaviour tests) from the profile audit",
+      "date": "2026-12-21T17:18:26Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "the profile reloads the error log and the attachment info every time it opens",
+      "date": "2026-12-21T17:18:26Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "local AIs get the best matching notes of an Obsidian vault (keyword search, read only, switch and folder in the profile)",
+      "date": "2026-12-21T16:25:42Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "profile button opens the memory notes in Obsidian (vault and note are settings)",
+      "date": "2026-12-21T15:56:40Z"
+    },
+    {
+      "planet": "assistent",
       "tag": "test",
       "scope": null,
       "text": "optional coverage of the page modules in the browser tests (npm run coverage:browser)",
@@ -132,34 +181,6 @@
       "scope": null,
       "text": "README with start, development commands and folder overview",
       "date": "2026-12-20T20:05:52Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "the changes tab test waits up to 30 s for the diff",
-      "date": "2026-12-20T19:21:42Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "tests-wiederholen waits for the page's own first load before stubbing fetch",
-      "date": "2026-12-20T19:12:28Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "the tasks tab test waits up to 20 s for the live answer",
-      "date": "2026-12-20T19:07:59Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "e2e-proposals no longer fails when Windows keeps the temp folder locked",
-      "date": "2026-12-20T18:54:37Z"
     },
     {
       "planet": "lernen",
