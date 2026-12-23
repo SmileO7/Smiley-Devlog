@@ -2,185 +2,241 @@
   "entries": [
     {
       "planet": "assistent",
-      "tag": "feat",
+      "tag": "merge",
       "scope": null,
-      "text": "the profile page is split into five tabs (Aussehen, Chat, Sprache, Andere KIs, System)",
-      "date": "2026-12-21T18:33:02Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "the profile page looks consistent (pill buttons, no fixed page buttons on top, checkboxes before their text)",
-      "date": "2026-12-21T17:51:34Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "the profile is tested in a real browser (settings kept in the file, reset, attachment days, clearing the error log)",
-      "date": "2026-12-21T17:26:34Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "plans 061 (profile refresh, done) and 062 (profile behaviour tests) from the profile audit",
-      "date": "2026-12-21T17:18:26Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "the profile reloads the error log and the attachment info every time it opens",
-      "date": "2026-12-21T17:18:26Z"
+      "text": "drawings in the chat",
+      "date": "2026-12-23T13:15:27Z"
     },
     {
       "planet": "assistent",
       "tag": "feat",
       "scope": null,
-      "text": "local AIs get the best matching notes of an Obsidian vault (keyword search, read only, switch and folder in the profile)",
-      "date": "2026-12-21T16:25:42Z"
+      "text": "svg and html blocks of an answer show as pictures",
+      "date": "2026-12-23T13:10:51Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "longer waits in browser tests",
+      "date": "2026-12-23T11:57:00Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "test",
+      "scope": null,
+      "text": "browser tests wait up to 30 s for the page (the CI machine is slow)",
+      "date": "2026-12-23T11:56:46Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "two tests no longer depend on a fast machine",
+      "date": "2026-12-23T11:54:24Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "test",
+      "scope": null,
+      "text": "two tests no longer depend on a fast machine",
+      "date": "2026-12-23T11:38:30Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "files tab",
+      "date": "2026-12-23T11:32:54Z"
     },
     {
       "planet": "assistent",
       "tag": "feat",
       "scope": null,
-      "text": "profile button opens the memory notes in Obsidian (vault and note are settings)",
-      "date": "2026-12-21T15:56:40Z"
+      "text": "files tab to look at the project of the open chat",
+      "date": "2026-12-23T11:20:08Z"
     },
     {
       "planet": "assistent",
-      "tag": "test",
+      "tag": "merge",
       "scope": null,
-      "text": "optional coverage of the page modules in the browser tests (npm run coverage:browser)",
-      "date": "2026-12-21T05:05:49Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "a deleted own skill stays out of the lists even if an earlier run reports it later",
-      "date": "2026-12-21T04:51:45Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "the page learns the server's start number from index.html, so the restart banner cannot be missed",
-      "date": "2026-12-21T04:46:37Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "the restart-note test waits for the page's first proposals answer before it replaces fetch",
-      "date": "2026-12-21T04:26:05Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "the stop hook runs only the fast tests, limited to 3 files at a time",
-      "date": "2026-12-21T04:19:22Z"
+      "text": "plan 083 (Chrome in the chat)",
+      "date": "2026-12-23T11:09:36Z"
     },
     {
       "planet": "assistent",
       "tag": "docs",
       "scope": null,
-      "text": "plans 055-060 from the improve audit (stop hook, test race, line endings, restart banner, deleted skill, browser coverage)",
-      "date": "2026-12-21T03:52:19Z"
+      "text": "plan 083 done",
+      "date": "2026-12-23T11:09:36Z"
     },
     {
       "planet": "assistent",
-      "tag": "style",
+      "tag": "feat",
       "scope": null,
-      "text": "let and const instead of var in the page modules; the linter forbids var",
-      "date": "2026-12-21T02:59:13Z"
+      "text": "Chrome in the chat, every action asks first",
+      "date": "2026-12-23T11:09:07Z"
     },
     {
       "planet": "assistent",
       "tag": "docs",
       "scope": null,
-      "text": "wishlist - hands-free conversation exists, the repository is private",
-      "date": "2026-12-21T02:25:48Z"
+      "text": "plan 083 (Chrome in the chat, actions only with approval)",
+      "date": "2026-12-23T11:04:27Z"
     },
     {
       "planet": "assistent",
-      "tag": "ci",
+      "tag": "merge",
       "scope": null,
-      "text": "drop the linux job, the project runs on Windows for now",
-      "date": "2026-12-21T02:08:27Z"
+      "text": "plans 081-082",
+      "date": "2026-12-23T10:45:56Z"
     },
     {
       "planet": "assistent",
-      "tag": "test",
+      "tag": "docs",
       "scope": null,
-      "text": "temp folders the tests make are removed when the test process ends",
-      "date": "2026-12-21T01:22:49Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "two tests check their Windows-only assumption only on Windows; the linux CI job counts",
-      "date": "2026-12-21T00:40:00Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "ci",
-      "scope": null,
-      "text": "a linux job runs the tests without the browser ones, to measure what is tied to Windows",
-      "date": "2026-12-20T23:55:29Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "the deleted-skill test waits for the run's init event instead of a fixed 600 ms",
-      "date": "2026-12-20T23:44:07Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "vorschlag-aktualisieren waits for the page's own first load before stubbing fetch",
-      "date": "2026-12-20T23:32:40Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "e2e-verzweigen waits up to 30 s for the chat to show on a slow runner",
-      "date": "2026-12-20T23:21:54Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "stale-banner test waits for the first /state answer before the server stops",
-      "date": "2026-12-20T22:57:43Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "e2e-changes clicks the card in the step in which it finds the button",
-      "date": "2026-12-20T20:59:33Z"
+      "text": "plans 081-082 done",
+      "date": "2026-12-23T10:45:56Z"
     },
     {
       "planet": "assistent",
       "tag": "fix",
       "scope": null,
-      "text": "the run log keeps a broken file as .defekt and writes through a temp file",
-      "date": "2026-12-20T20:45:28Z"
+      "text": "skill and suggestion clicks keep the draft",
+      "date": "2026-12-23T10:44:11Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "queued messages follow the new session",
+      "date": "2026-12-23T10:41:02Z"
     },
     {
       "planet": "assistent",
       "tag": "docs",
       "scope": null,
-      "text": "README with start, development commands and folder overview",
-      "date": "2026-12-20T20:05:52Z"
+      "text": "plans 081 and 082 (queue after a new session, clicks keep the draft)",
+      "date": "2026-12-23T10:40:03Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "plan 080",
+      "date": "2026-12-23T10:00:46Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plan 080 done",
+      "date": "2026-12-23T10:00:45Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "draft, attachments and queued messages stay with their chat",
+      "date": "2026-12-23T10:00:32Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plan 080 (draft, attachments and queue per chat)",
+      "date": "2026-12-23T09:55:00Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "plans 078-079",
+      "date": "2026-12-23T09:50:11Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plans 078-079 done",
+      "date": "2026-12-23T09:50:11Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "a failed undo leaves the files as they were",
+      "date": "2026-12-23T09:49:05Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "spoken text never reaches another chat",
+      "date": "2026-12-23T09:30:52Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plans 078 and 079 (spoken text in the wrong chat, partial undo)",
+      "date": "2026-12-23T09:26:20Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "plans 074-077",
+      "date": "2026-12-23T08:19:37Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "plans 074-077 done",
+      "date": "2026-12-23T08:19:37Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "a skipped schedule still knows its running chat",
+      "date": "2026-12-23T08:16:58Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "refuse to test or adopt a changed worktree",
+      "date": "2026-12-23T08:10:57Z"
+    },
+    {
+      "planet": "game",
+      "tag": "fix",
+      "scope": "cloud",
+      "text": "nach dem Cloud-Laden neu starten",
+      "date": "2026-12-22T13:17:48Z"
+    },
+    {
+      "planet": "game",
+      "tag": "perf",
+      "scope": "prestige",
+      "text": "Baum-Effekte zwischenspeichern",
+      "date": "2026-12-22T10:41:34Z"
+    },
+    {
+      "planet": "game",
+      "tag": "fix",
+      "scope": "balance",
+      "text": "globalen Multiplikator nur noch an einer Stelle berechnen",
+      "date": "2026-12-22T10:23:57Z"
+    },
+    {
+      "planet": "game",
+      "tag": "fix",
+      "scope": "save",
+      "text": "Gems, Cooldowns und Gilden-Fortschritt speichern",
+      "date": "2026-12-22T10:14:00Z"
     },
     {
       "planet": "lernen",
@@ -664,34 +720,6 @@
       "scope": null,
       "text": "split SG.ts into ClickSystem, ProgressSystem and UISystem (1348 -> 629 lines)",
       "date": "2026-12-04T17:09:13Z"
-    },
-    {
-      "planet": "game",
-      "tag": "fix",
-      "scope": null,
-      "text": "mine lab and shop tabs rebuild after a purchase (showed stale levels and buy buttons)",
-      "date": "2026-12-04T17:05:42Z"
-    },
-    {
-      "planet": "game",
-      "tag": "test",
-      "scope": null,
-      "text": "stale-state check for all windows; remove duplicate skill tree button handler",
-      "date": "2026-12-04T16:58:03Z"
-    },
-    {
-      "planet": "game",
-      "tag": "fix",
-      "scope": null,
-      "text": "pet shop lock text names the real upgrade (Süße Begleiter), drop stale ID",
-      "date": "2026-12-04T16:41:41Z"
-    },
-    {
-      "planet": "game",
-      "tag": "fix",
-      "scope": null,
-      "text": "pet shop re-renders on open (stayed locked after buying the license)",
-      "date": "2026-12-04T16:40:15Z"
     },
     {
       "planet": "d3-companion",
