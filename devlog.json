@@ -4,6 +4,41 @@
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
+      "text": "plan 084 (security lists know the approval files and the vault file)",
+      "date": "2026-12-24T11:30:44Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "the security lists know the approval files and the vault file",
+      "date": "2026-12-24T11:29:23Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "side window has five tabs, not four",
+      "date": "2026-12-24T11:12:42Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "show whole chat messages, remove the \"Mehr anzeigen\" fold",
+      "date": "2026-12-24T11:07:53Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "side window tabs sit in one row, the window is bigger in wide windows",
+      "date": "2026-12-24T10:55:34Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
       "text": "drawings in the chat",
       "date": "2026-12-23T13:15:27Z"
     },
@@ -174,41 +209,6 @@
       "scope": null,
       "text": "spoken text never reaches another chat",
       "date": "2026-12-23T09:30:52Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "plans 078 and 079 (spoken text in the wrong chat, partial undo)",
-      "date": "2026-12-23T09:26:20Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "plans 074-077",
-      "date": "2026-12-23T08:19:37Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "plans 074-077 done",
-      "date": "2026-12-23T08:19:37Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "a skipped schedule still knows its running chat",
-      "date": "2026-12-23T08:16:58Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "refuse to test or adopt a changed worktree",
-      "date": "2026-12-23T08:10:57Z"
     },
     {
       "planet": "game",
