@@ -4,211 +4,211 @@
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "plan 084 (security lists know the approval files and the vault file)",
-      "date": "2026-12-24T11:30:44Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "the security lists know the approval files and the vault file",
-      "date": "2026-12-24T11:29:23Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "side window has five tabs, not four",
-      "date": "2026-12-24T11:12:42Z"
+      "text": "feature/gerade",
+      "date": "2026-12-25T03:08:10Z"
     },
     {
       "planet": "assistent",
       "tag": "feat",
       "scope": null,
-      "text": "show whole chat messages, remove the \"Mehr anzeigen\" fold",
-      "date": "2026-12-24T11:07:53Z"
+      "text": "show the current activity and step in the tasks tab",
+      "date": "2026-12-25T03:08:10Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "style",
+      "scope": null,
+      "text": "make the session bar larger",
+      "date": "2026-12-25T02:54:25Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "feature/sitzungsleiste",
+      "date": "2026-12-25T02:39:07Z"
     },
     {
       "planet": "assistent",
       "tag": "feat",
       "scope": null,
-      "text": "side window tabs sit in one row, the window is bigger in wide windows",
-      "date": "2026-12-24T10:55:34Z"
+      "text": "show a session bar above the input field",
+      "date": "2026-12-25T02:38:10Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "drawings in the chat",
-      "date": "2026-12-23T13:15:27Z"
+      "text": "feature/tests-reiter",
+      "date": "2026-12-25T02:13:07Z"
     },
     {
       "planet": "assistent",
       "tag": "feat",
       "scope": null,
-      "text": "svg and html blocks of an answer show as pictures",
-      "date": "2026-12-23T13:10:51Z"
+      "text": "show test results in a \"Tests\" tab of the side window",
+      "date": "2026-12-25T02:11:07Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "longer waits in browser tests",
-      "date": "2026-12-23T11:57:00Z"
+      "text": "advisor/090-antwort-ende",
+      "date": "2026-12-25T00:55:45Z"
     },
     {
       "planet": "assistent",
-      "tag": "test",
+      "tag": "fix",
       "scope": null,
-      "text": "browser tests wait up to 30 s for the page (the CI machine is slow)",
-      "date": "2026-12-23T11:56:46Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "two tests no longer depend on a fast machine",
-      "date": "2026-12-23T11:54:24Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "two tests no longer depend on a fast machine",
-      "date": "2026-12-23T11:38:30Z"
+      "text": "close a run whose end never reached the page",
+      "date": "2026-12-25T00:55:14Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "files tab",
-      "date": "2026-12-23T11:32:54Z"
+      "text": "advisor/089-lange-texte",
+      "date": "2026-12-25T00:43:30Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "show stored chat texts up to 100000 characters instead of 8000",
+      "date": "2026-12-25T00:42:48Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "fix/nachzaehlen-nach-anlegen",
+      "date": "2026-12-25T00:27:44Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "never say nothing when the command may create the files first",
+      "date": "2026-12-25T00:27:44Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "feat/riskante-befehle",
+      "date": "2026-12-25T00:10:21Z"
     },
     {
       "planet": "assistent",
       "tag": "feat",
       "scope": null,
-      "text": "files tab to look at the project of the open chat",
-      "date": "2026-12-23T11:20:08Z"
+      "text": "ask before destructive commands and show what would be lost",
+      "date": "2026-12-25T00:09:59Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "plan 083 (Chrome in the chat)",
-      "date": "2026-12-23T11:09:36Z"
+      "text": "advisor/088-bauen-mit-sonnet",
+      "date": "2026-12-24T23:08:22Z"
     },
     {
       "planet": "assistent",
-      "tag": "docs",
+      "tag": "fix",
       "scope": null,
-      "text": "plan 083 done",
-      "date": "2026-12-23T11:09:36Z"
+      "text": "build proposals with sonnet instead of the Claude Code default",
+      "date": "2026-12-24T23:08:22Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "advisor/087-vormerken-einstellungen",
+      "date": "2026-12-24T23:05:06Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "send queued messages with the settings from the moment of queuing",
+      "date": "2026-12-24T23:05:06Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "feat/zeitplan-sonnet",
+      "date": "2026-12-24T22:33:00Z"
     },
     {
       "planet": "assistent",
       "tag": "feat",
       "scope": null,
-      "text": "Chrome in the chat, every action asks first",
-      "date": "2026-12-23T11:09:07Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "plan 083 (Chrome in the chat, actions only with approval)",
-      "date": "2026-12-23T11:04:27Z"
+      "text": "Zeitpläne laufen mit Sonnet statt mit dem Claude-Code-Standard",
+      "date": "2026-12-24T22:33:00Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "plans 081-082",
-      "date": "2026-12-23T10:45:56Z"
+      "text": "feat/auswahl-ohne-standard",
+      "date": "2026-12-24T22:30:35Z"
     },
     {
       "planet": "assistent",
-      "tag": "docs",
+      "tag": "feat",
       "scope": null,
-      "text": "plans 081-082 done",
-      "date": "2026-12-23T10:45:56Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "skill and suggestion clicks keep the draft",
-      "date": "2026-12-23T10:44:11Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "queued messages follow the new session",
-      "date": "2026-12-23T10:41:02Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "plans 081 and 082 (queue after a new session, clicks keep the draft)",
-      "date": "2026-12-23T10:40:03Z"
+      "text": "Auswahl ohne Standard und ohne Fable, Sonnet und Mittel vorausgewählt",
+      "date": "2026-12-24T22:30:35Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "plan 080",
-      "date": "2026-12-23T10:00:46Z"
+      "text": "auto-69efb244-kaputte-zeitpl-ne-beim-laden-a (vorschlag 69efb244)",
+      "date": "2026-12-24T21:29:31Z"
     },
     {
       "planet": "assistent",
-      "tag": "docs",
+      "tag": "feat",
       "scope": null,
-      "text": "plan 080 done",
-      "date": "2026-12-23T10:00:45Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "draft, attachments and queued messages stay with their chat",
-      "date": "2026-12-23T10:00:32Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "plan 080 (draft, attachments and queue per chat)",
-      "date": "2026-12-23T09:55:00Z"
+      "text": "Kaputte Zeitpläne beim Laden aussortieren (vorschlag 69efb244)",
+      "date": "2026-12-24T21:17:12Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "plans 078-079",
-      "date": "2026-12-23T09:50:11Z"
+      "text": "auto-eb20c80e-claude-ausgabe-als-utf-8-lesen (vorschlag eb20c80e)",
+      "date": "2026-12-24T21:16:51Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Claude-Ausgabe als UTF-8 lesen (Umlaute an Stückgrenzen) (vorschlag eb20c80e)",
+      "date": "2026-12-24T21:07:34Z"
     },
     {
       "planet": "assistent",
       "tag": "docs",
       "scope": null,
-      "text": "plans 078-079 done",
-      "date": "2026-12-23T09:50:11Z"
+      "text": "plans 084-086 moved to the archive, README marks them as merged",
+      "date": "2026-12-24T21:06:47Z"
     },
     {
       "planet": "assistent",
-      "tag": "fix",
+      "tag": "merge",
       "scope": null,
-      "text": "a failed undo leaves the files as they were",
-      "date": "2026-12-23T09:49:05Z"
+      "text": "plan 086 (side window opens as a drawer in narrow windows)",
+      "date": "2026-12-24T20:57:37Z"
     },
     {
       "planet": "assistent",
-      "tag": "fix",
+      "tag": "merge",
       "scope": null,
-      "text": "spoken text never reaches another chat",
-      "date": "2026-12-23T09:30:52Z"
+      "text": "plan 085 (full-screen pages share one CSS block)",
+      "date": "2026-12-24T20:57:37Z"
     },
     {
       "planet": "game",
