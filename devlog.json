@@ -4,6 +4,76 @@
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
+      "text": "feat/update-hinweis",
+      "date": "2026-12-25T15:17:15Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "keep a running update safe from restarts, short limits and lost schedules",
+      "date": "2026-12-25T15:16:51Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "update notice",
+      "date": "2026-12-25T15:06:29Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "show the update banner",
+      "date": "2026-12-25T15:05:52Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "update routes, block sending during an update",
+      "date": "2026-12-25T14:55:32Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "compare Claude Code versions and run the update",
+      "date": "2026-12-25T14:53:57Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "design and plan for the update notice",
+      "date": "2026-12-25T14:52:32Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "design and plan for the second brain pilot",
+      "date": "2026-12-25T14:20:30Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "feature/cache-rueckfrage",
+      "date": "2026-12-25T14:05:13Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "ask before sending into a cold prompt cache",
+      "date": "2026-12-25T14:05:13Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
       "text": "feature/gerade",
       "date": "2026-12-25T03:08:10Z"
     },
@@ -139,76 +209,6 @@
       "scope": null,
       "text": "feat/zeitplan-sonnet",
       "date": "2026-12-24T22:33:00Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Zeitpläne laufen mit Sonnet statt mit dem Claude-Code-Standard",
-      "date": "2026-12-24T22:33:00Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "feat/auswahl-ohne-standard",
-      "date": "2026-12-24T22:30:35Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Auswahl ohne Standard und ohne Fable, Sonnet und Mittel vorausgewählt",
-      "date": "2026-12-24T22:30:35Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "auto-69efb244-kaputte-zeitpl-ne-beim-laden-a (vorschlag 69efb244)",
-      "date": "2026-12-24T21:29:31Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Kaputte Zeitpläne beim Laden aussortieren (vorschlag 69efb244)",
-      "date": "2026-12-24T21:17:12Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "auto-eb20c80e-claude-ausgabe-als-utf-8-lesen (vorschlag eb20c80e)",
-      "date": "2026-12-24T21:16:51Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Claude-Ausgabe als UTF-8 lesen (Umlaute an Stückgrenzen) (vorschlag eb20c80e)",
-      "date": "2026-12-24T21:07:34Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "plans 084-086 moved to the archive, README marks them as merged",
-      "date": "2026-12-24T21:06:47Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "plan 086 (side window opens as a drawer in narrow windows)",
-      "date": "2026-12-24T20:57:37Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "plan 085 (full-screen pages share one CSS block)",
-      "date": "2026-12-24T20:57:37Z"
     },
     {
       "planet": "game",
