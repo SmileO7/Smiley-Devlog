@@ -2,213 +2,213 @@
   "entries": [
     {
       "planet": "assistent",
-      "tag": "merge",
+      "tag": "ci",
       "scope": null,
-      "text": "feat/update-hinweis",
-      "date": "2026-12-25T15:17:15Z"
+      "text": "nur 2 Testdateien gleichzeitig, Zeitlimit 40 Minuten",
+      "date": "2026-12-27T10:37:31Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "test",
+      "scope": null,
+      "text": "bei Zeitablauf den Zustand der Seite ausgeben",
+      "date": "2026-12-27T09:36:13Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "test",
+      "scope": null,
+      "text": "Sprechblasen-Test misst bei laufender Antwort",
+      "date": "2026-12-27T08:25:46Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "test",
+      "scope": null,
+      "text": "wacklige Tests warten auf den geladenen Chat",
+      "date": "2026-12-27T07:57:52Z"
     },
     {
       "planet": "assistent",
       "tag": "fix",
       "scope": null,
-      "text": "keep a running update safe from restarts, short limits and lost schedules",
-      "date": "2026-12-25T15:16:51Z"
+      "text": "Ausblenden-Knopf der Leiste bleibt oben rechts, Kontextwert nur einmal",
+      "date": "2026-12-27T07:12:09Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "neue Antwort erscheint auch bei offenem Bearbeiten-Feld",
+      "date": "2026-12-27T06:23:21Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "abgelehnte oder verlorene Server-Aufrufe werden angezeigt",
+      "date": "2026-12-27T05:54:54Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Smileys Antworten sind Sprechblasen",
+      "date": "2026-12-27T05:17:14Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Live-Zeile unter Smiley zeigt die laufende Aktion",
+      "date": "2026-12-27T04:59:38Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Smiley steht in der Mitte über dem schmalen Chat",
+      "date": "2026-12-27T04:39:50Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Chat-Titel neben Smiley steht mittig und ist ganz lesbar",
+      "date": "2026-12-27T03:33:35Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "kein „läuft gerade“-Schild in der breiten Ansicht neben Smiley",
+      "date": "2026-12-27T02:48:45Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Chat-Kopf neben Smiley zeigt nur den Titel, Ordner und Rückfrage stehen rechts",
+      "date": "2026-12-27T02:41:38Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Seitenfenster neben Smiley steht bei breitem Fenster fest rechts",
+      "date": "2026-12-27T02:36:39Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "test",
+      "scope": null,
+      "text": "Begrüßungs-Test wartet auf Chatliste und Vorschläge",
+      "date": "2026-12-27T01:46:16Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "Seitenfenster neben Smiley reicht bis unten, Schließen liegt nicht mehr auf den Reitern",
+      "date": "2026-12-27T01:01:08Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "Antwort gilt erst als fertig, wenn der Claude-Prozess endet",
+      "date": "2026-12-27T01:01:06Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "kürzere Chatliste neben Smiley",
+      "date": "2026-12-27T00:21:50Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Begrüßung auf dem Startbild sagt, was ansteht",
+      "date": "2026-12-26T23:46:10Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Chatliste und offener Chat neben Smiley",
+      "date": "2026-12-26T22:51:01Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Smileys Charakter bei selbst gesendeten Nachrichten",
+      "date": "2026-12-26T21:39:27Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Gesicht auf dem Kern, Mimik je Zustand",
+      "date": "2026-12-26T19:58:49Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "verworfenes Diktat bleibt verworfen, Startbild sendet immer an Claude",
+      "date": "2026-12-26T14:38:59Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Verknüpfung öffnet das Startbild",
+      "date": "2026-12-26T14:16:55Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "HQ-Zeile auf dem Startbild",
+      "date": "2026-12-26T13:37:10Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Mikrofon auf dem Startbild",
+      "date": "2026-12-26T13:34:22Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "test",
+      "scope": null,
+      "text": "Startbild-Test an das Testdoppel angepasst",
+      "date": "2026-12-26T13:31:39Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Smiley-Startbild mit Senden",
+      "date": "2026-12-26T13:31:16Z"
     },
     {
       "planet": "assistent",
       "tag": "docs",
       "scope": null,
-      "text": "update notice",
-      "date": "2026-12-25T15:06:29Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "show the update banner",
-      "date": "2026-12-25T15:05:52Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "update routes, block sending during an update",
-      "date": "2026-12-25T14:55:32Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "compare Claude Code versions and run the update",
-      "date": "2026-12-25T14:53:57Z"
+      "text": "Bauplan Smiley-Startbild",
+      "date": "2026-12-26T13:22:28Z"
     },
     {
       "planet": "assistent",
       "tag": "docs",
       "scope": null,
-      "text": "design and plan for the update notice",
-      "date": "2026-12-25T14:52:32Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "design and plan for the second brain pilot",
-      "date": "2026-12-25T14:20:30Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "feature/cache-rueckfrage",
-      "date": "2026-12-25T14:05:13Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "ask before sending into a cold prompt cache",
-      "date": "2026-12-25T14:05:13Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "feature/gerade",
-      "date": "2026-12-25T03:08:10Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "show the current activity and step in the tasks tab",
-      "date": "2026-12-25T03:08:10Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "style",
-      "scope": null,
-      "text": "make the session bar larger",
-      "date": "2026-12-25T02:54:25Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "feature/sitzungsleiste",
-      "date": "2026-12-25T02:39:07Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "show a session bar above the input field",
-      "date": "2026-12-25T02:38:10Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "feature/tests-reiter",
-      "date": "2026-12-25T02:13:07Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "show test results in a \"Tests\" tab of the side window",
-      "date": "2026-12-25T02:11:07Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "advisor/090-antwort-ende",
-      "date": "2026-12-25T00:55:45Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "close a run whose end never reached the page",
-      "date": "2026-12-25T00:55:14Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "advisor/089-lange-texte",
-      "date": "2026-12-25T00:43:30Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "show stored chat texts up to 100000 characters instead of 8000",
-      "date": "2026-12-25T00:42:48Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "fix/nachzaehlen-nach-anlegen",
-      "date": "2026-12-25T00:27:44Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "never say nothing when the command may create the files first",
-      "date": "2026-12-25T00:27:44Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "feat/riskante-befehle",
-      "date": "2026-12-25T00:10:21Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "ask before destructive commands and show what would be lost",
-      "date": "2026-12-25T00:09:59Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "advisor/088-bauen-mit-sonnet",
-      "date": "2026-12-24T23:08:22Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "build proposals with sonnet instead of the Claude Code default",
-      "date": "2026-12-24T23:08:22Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "advisor/087-vormerken-einstellungen",
-      "date": "2026-12-24T23:05:06Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "send queued messages with the settings from the moment of queuing",
-      "date": "2026-12-24T23:05:06Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "feat/zeitplan-sonnet",
-      "date": "2026-12-24T22:33:00Z"
+      "text": "Entwurf Smiley-Startbild",
+      "date": "2026-12-26T13:17:48Z"
     },
     {
       "planet": "game",
