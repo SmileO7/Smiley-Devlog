@@ -2,213 +2,213 @@
   "entries": [
     {
       "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Chips-Test wartet auf die Listen",
+      "date": "2026-12-28T15:20:28Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "test",
+      "scope": null,
+      "text": "auf Modell- und Ordnerliste warten",
+      "date": "2026-12-28T15:20:28Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Chips in der Eingabekarte",
+      "date": "2026-12-28T15:04:54Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Projektordner und Erst-fragen als Chips in der Eingabekarte",
+      "date": "2026-12-28T14:45:57Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Schrift Candara und Ordnerauswahl",
+      "date": "2026-12-28T13:20:49Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "Ordnerauswahl lesbar und direkt aufgeklappt",
+      "date": "2026-12-28T13:20:32Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Schrift Candara auf der ganzen Seite",
+      "date": "2026-12-28T13:20:32Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "kurze Chatliste mit zugeklappten Ordnern",
+      "date": "2026-12-28T10:52:16Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Eingabefeld im schmalen Fenster",
+      "date": "2026-12-28T09:52:13Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "Schreibfeld in schmaler Eingabekarte bekommt eine eigene Zeile",
+      "date": "2026-12-28T09:52:11Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "CI auf vier Rechnern",
+      "date": "2026-12-28T09:03:36Z"
+    },
+    {
+      "planet": "assistent",
       "tag": "ci",
       "scope": null,
-      "text": "nur 2 Testdateien gleichzeitig, Zeitlimit 40 Minuten",
-      "date": "2026-12-27T10:37:31Z"
+      "text": "Tests auf vier statt zwei Rechner verteilen",
+      "date": "2026-12-28T08:46:23Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Textspalte beim Verkleinern",
+      "date": "2026-12-28T07:31:18Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "Seiten-Knöpfe drücken die Textspalte beim Verkleinern nicht mehr zusammen",
+      "date": "2026-12-28T07:31:18Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Seiten-Knöpfe auch über dem offenen Chat",
+      "date": "2026-12-28T07:13:51Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Seiten-Knöpfe auch über dem offenen Chat unten rechts",
+      "date": "2026-12-28T07:12:23Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Verlauf mit den Reitern Änderungen und Aktivität",
+      "date": "2026-12-28T06:45:36Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "\"Verlauf\" mit den Reitern Änderungen und Aktivität",
+      "date": "2026-12-28T06:44:36Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Einstellungen mit Reitern statt Mehr-Menü",
+      "date": "2026-12-28T06:13:45Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "\"Einstellungen\" mit Reitern statt \"Mehr\"-Menü",
+      "date": "2026-12-28T06:11:36Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "Chat-Titel im schmalen Fenster nicht mehr zusammengedrückt",
+      "date": "2026-12-28T05:22:43Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Werkstatt entfernt, alles steht neben dem Startbild",
+      "date": "2026-12-28T04:39:12Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Werkstatt entfernt, das Startbild ist die einzige Startseite",
+      "date": "2026-12-28T04:12:51Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "\"Mehr\"-Menü, HQ-Seite und Nutzungsbalken ziehen aus der Werkstatt um",
+      "date": "2026-12-28T02:22:50Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Suche, Ordner und alle Chats links neben Smiley",
+      "date": "2026-12-28T01:40:40Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Vorschläge als schon erledigt ablegen",
+      "date": "2026-12-28T01:05:09Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Vorschläge als schon erledigt ablegen",
+      "date": "2026-12-28T01:03:09Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "extern laufende Chats nicht löschen lassen (vorschlag af172e5f)",
+      "date": "2026-12-27T23:50:48Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Doku zum Wächter nennt die Grep-Suche (vorschlag 526ae950)",
+      "date": "2026-12-27T23:50:47Z"
     },
     {
       "planet": "assistent",
       "tag": "test",
       "scope": null,
-      "text": "bei Zeitablauf den Zustand der Seite ausgeben",
-      "date": "2026-12-27T09:36:13Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "Sprechblasen-Test misst bei laufender Antwort",
-      "date": "2026-12-27T08:25:46Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "wacklige Tests warten auf den geladenen Chat",
-      "date": "2026-12-27T07:57:52Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "Ausblenden-Knopf der Leiste bleibt oben rechts, Kontextwert nur einmal",
-      "date": "2026-12-27T07:12:09Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "neue Antwort erscheint auch bei offenem Bearbeiten-Feld",
-      "date": "2026-12-27T06:23:21Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "abgelehnte oder verlorene Server-Aufrufe werden angezeigt",
-      "date": "2026-12-27T05:54:54Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Smileys Antworten sind Sprechblasen",
-      "date": "2026-12-27T05:17:14Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Live-Zeile unter Smiley zeigt die laufende Aktion",
-      "date": "2026-12-27T04:59:38Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Smiley steht in der Mitte über dem schmalen Chat",
-      "date": "2026-12-27T04:39:50Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Chat-Titel neben Smiley steht mittig und ist ganz lesbar",
-      "date": "2026-12-27T03:33:35Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "kein „läuft gerade“-Schild in der breiten Ansicht neben Smiley",
-      "date": "2026-12-27T02:48:45Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Chat-Kopf neben Smiley zeigt nur den Titel, Ordner und Rückfrage stehen rechts",
-      "date": "2026-12-27T02:41:38Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Seitenfenster neben Smiley steht bei breitem Fenster fest rechts",
-      "date": "2026-12-27T02:36:39Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "Begrüßungs-Test wartet auf Chatliste und Vorschläge",
-      "date": "2026-12-27T01:46:16Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "Seitenfenster neben Smiley reicht bis unten, Schließen liegt nicht mehr auf den Reitern",
-      "date": "2026-12-27T01:01:08Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "Antwort gilt erst als fertig, wenn der Claude-Prozess endet",
-      "date": "2026-12-27T01:01:06Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "kürzere Chatliste neben Smiley",
-      "date": "2026-12-27T00:21:50Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Begrüßung auf dem Startbild sagt, was ansteht",
-      "date": "2026-12-26T23:46:10Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Chatliste und offener Chat neben Smiley",
-      "date": "2026-12-26T22:51:01Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Smileys Charakter bei selbst gesendeten Nachrichten",
-      "date": "2026-12-26T21:39:27Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Gesicht auf dem Kern, Mimik je Zustand",
-      "date": "2026-12-26T19:58:49Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "verworfenes Diktat bleibt verworfen, Startbild sendet immer an Claude",
-      "date": "2026-12-26T14:38:59Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Verknüpfung öffnet das Startbild",
-      "date": "2026-12-26T14:16:55Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "HQ-Zeile auf dem Startbild",
-      "date": "2026-12-26T13:37:10Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Mikrofon auf dem Startbild",
-      "date": "2026-12-26T13:34:22Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "Startbild-Test an das Testdoppel angepasst",
-      "date": "2026-12-26T13:31:39Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Smiley-Startbild mit Senden",
-      "date": "2026-12-26T13:31:16Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "Bauplan Smiley-Startbild",
-      "date": "2026-12-26T13:22:28Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "Entwurf Smiley-Startbild",
-      "date": "2026-12-26T13:17:48Z"
+      "text": "nach einer Freigabe warten, bis die alte Karte weg ist",
+      "date": "2026-12-27T23:21:37Z"
     },
     {
       "planet": "game",
