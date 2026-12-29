@@ -2,213 +2,234 @@
   "entries": [
     {
       "planet": "assistent",
+      "tag": "ci",
+      "scope": null,
+      "text": "Tests nur noch von Hand starten",
+      "date": "2026-12-29T14:28:56Z"
+    },
+    {
+      "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "Chips-Test wartet auf die Listen",
-      "date": "2026-12-28T15:20:28Z"
+      "text": "HQ-Textdateien im Chat lesen",
+      "date": "2026-12-29T14:14:47Z"
     },
     {
       "planet": "assistent",
       "tag": "test",
       "scope": null,
-      "text": "auf Modell- und Ordnerliste warten",
-      "date": "2026-12-28T15:20:28Z"
+      "text": "geteiltes Projekt nennt, dass Dateien nicht gelesen werden",
+      "date": "2026-12-29T14:04:55Z"
     },
     {
       "planet": "assistent",
-      "tag": "merge",
+      "tag": "docs",
       "scope": null,
-      "text": "Chips in der Eingabekarte",
-      "date": "2026-12-28T15:04:54Z"
+      "text": "HQ-Textdateien im Chat",
+      "date": "2026-12-29T14:03:43Z"
     },
     {
       "planet": "assistent",
       "tag": "feat",
       "scope": null,
-      "text": "Projektordner und Erst-fragen als Chips in der Eingabekarte",
-      "date": "2026-12-28T14:45:57Z"
+      "text": "HQ-Textdateien im Chat lesen",
+      "date": "2026-12-29T13:59:21Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "HQ-Textdateien eines Projekts abfragen",
+      "date": "2026-12-29T13:56:23Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "Schrift Candara und Ordnerauswahl",
-      "date": "2026-12-28T13:20:49Z"
+      "text": "Status eigener Gaming-Sessions ändern",
+      "date": "2026-12-29T13:43:31Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "friends",
+      "text": "load shared projects from server before unfriending",
+      "date": "2026-12-29T13:39:08Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Status eigener Gaming-Sessions aus dem Chat ändern",
+      "date": "2026-12-29T12:54:04Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "HQ-Sessions anlegen",
+      "date": "2026-12-29T12:40:21Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "docs",
+      "scope": "areas",
+      "text": "update register path in concept docs",
+      "date": "2026-12-29T12:35:34Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "refactor",
+      "scope": "areas",
+      "text": "move area register to shared",
+      "date": "2026-12-29T12:34:42Z"
     },
     {
       "planet": "assistent",
       "tag": "fix",
       "scope": null,
-      "text": "Ordnerauswahl lesbar und direkt aufgeklappt",
-      "date": "2026-12-28T13:20:32Z"
+      "text": "Ziel auf der Session-Karte beschriften",
+      "date": "2026-12-29T12:31:15Z"
     },
     {
       "planet": "assistent",
       "tag": "feat",
       "scope": null,
-      "text": "Schrift Candara auf der ganzen Seite",
-      "date": "2026-12-28T13:20:32Z"
+      "text": "HQ-Sessions aus dem Chat anlegen",
+      "date": "2026-12-29T12:29:10Z"
     },
     {
       "planet": "assistent",
       "tag": "feat",
       "scope": null,
-      "text": "kurze Chatliste mit zugeklappten Ordnern",
-      "date": "2026-12-28T10:52:16Z"
+      "text": "HQ-Sessions schreiben (Datenschicht)",
+      "date": "2026-12-29T12:24:35Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "Entwurf HQ-Sessions anlegen",
+      "date": "2026-12-29T12:24:10Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "Eingabefeld im schmalen Fenster",
-      "date": "2026-12-28T09:52:13Z"
+      "text": "HQ-Gaming lesen",
+      "date": "2026-12-29T12:16:54Z"
     },
     {
       "planet": "assistent",
-      "tag": "fix",
+      "tag": "feat",
       "scope": null,
-      "text": "Schreibfeld in schmaler Eingabekarte bekommt eine eigene Zeile",
-      "date": "2026-12-28T09:52:11Z"
+      "text": "HQ-Gaming-Bereich im Chat lesen",
+      "date": "2026-12-29T12:16:53Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "CI auf vier Rechnern",
-      "date": "2026-12-28T09:03:36Z"
+      "text": "HQ-Meilensteine abhaken",
+      "date": "2026-12-28T22:13:56Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "HQ-Meilensteine im Chat abhaken und wieder öffnen",
+      "date": "2026-12-28T22:13:55Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "HQ-Aufgabenstatus im Chat",
+      "date": "2026-12-28T21:32:48Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Status eigener HQ-Aufgaben im Chat ändern",
+      "date": "2026-12-28T21:32:48Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "HQ-Meilensteine im Chat",
+      "date": "2026-12-28T20:42:10Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "HQ-Meilensteine im Chat anlegen und anzeigen",
+      "date": "2026-12-28T20:42:08Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "HQ-Projekte im Chat",
+      "date": "2026-12-28T20:13:17Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "HQ-Projekte im Chat einsehen und anlegen",
+      "date": "2026-12-28T20:13:16Z"
     },
     {
       "planet": "assistent",
       "tag": "ci",
       "scope": null,
-      "text": "Tests auf vier statt zwei Rechner verteilen",
-      "date": "2026-12-28T08:46:23Z"
+      "text": "checkout und setup-node auf v7 (Node 24)",
+      "date": "2026-12-28T19:36:08Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "Textspalte beim Verkleinern",
-      "date": "2026-12-28T07:31:18Z"
+      "text": "HQ-Aufgaben im Chat anlegen",
+      "date": "2026-12-28T19:26:41Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "HQ-Aufgaben im Chat anlegen, erst nach Klick auf die Karte",
+      "date": "2026-12-28T19:26:40Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Ordnerauswahl aufgeraeumt und HQ-Aufgaben im Chat",
+      "date": "2026-12-28T18:20:29Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "HQ-Aufgaben im Chat lesen",
+      "date": "2026-12-28T18:20:14Z"
     },
     {
       "planet": "assistent",
       "tag": "fix",
       "scope": null,
-      "text": "Seiten-Knöpfe drücken die Textspalte beim Verkleinern nicht mehr zusammen",
-      "date": "2026-12-28T07:31:18Z"
+      "text": "Ordnerauswahl zeigt nur echte Projekte",
+      "date": "2026-12-28T17:11:24Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "Seiten-Knöpfe auch über dem offenen Chat",
-      "date": "2026-12-28T07:13:51Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Seiten-Knöpfe auch über dem offenen Chat unten rechts",
-      "date": "2026-12-28T07:12:23Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "Verlauf mit den Reitern Änderungen und Aktivität",
-      "date": "2026-12-28T06:45:36Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "\"Verlauf\" mit den Reitern Änderungen und Aktivität",
-      "date": "2026-12-28T06:44:36Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "Einstellungen mit Reitern statt Mehr-Menü",
-      "date": "2026-12-28T06:13:45Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "\"Einstellungen\" mit Reitern statt \"Mehr\"-Menü",
-      "date": "2026-12-28T06:11:36Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "Chat-Titel im schmalen Fenster nicht mehr zusammengedrückt",
-      "date": "2026-12-28T05:22:43Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "Werkstatt entfernt, alles steht neben dem Startbild",
-      "date": "2026-12-28T04:39:12Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Werkstatt entfernt, das Startbild ist die einzige Startseite",
-      "date": "2026-12-28T04:12:51Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "\"Mehr\"-Menü, HQ-Seite und Nutzungsbalken ziehen aus der Werkstatt um",
-      "date": "2026-12-28T02:22:50Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Suche, Ordner und alle Chats links neben Smiley",
-      "date": "2026-12-28T01:40:40Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "Vorschläge als schon erledigt ablegen",
-      "date": "2026-12-28T01:05:09Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Vorschläge als schon erledigt ablegen",
-      "date": "2026-12-28T01:03:09Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "extern laufende Chats nicht löschen lassen (vorschlag af172e5f)",
-      "date": "2026-12-27T23:50:48Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "Doku zum Wächter nennt die Grep-Suche (vorschlag 526ae950)",
-      "date": "2026-12-27T23:50:47Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "nach einer Freigabe warten, bis die alte Karte weg ist",
-      "date": "2026-12-27T23:21:37Z"
+      "text": "Reiter im Seitenfenster waehlbar",
+      "date": "2026-12-28T16:20:31Z"
     },
     {
       "planet": "game",
@@ -678,34 +699,6 @@
       "scope": "chronik",
       "text": "accept slow/fast device clocks, log task and project edits",
       "date": "2026-12-05T18:06:19Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "docs",
-      "scope": "chronik",
-      "text": "document activity log",
-      "date": "2026-12-05T18:00:43Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "feat",
-      "scope": "chronik",
-      "text": "log gaming, knowledge and library activity",
-      "date": "2026-12-05T18:00:06Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "feat",
-      "scope": "chronik",
-      "text": "log work activity",
-      "date": "2026-12-05T17:57:38Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "feat",
-      "scope": "chronik",
-      "text": "add chronik page and navigation",
-      "date": "2026-12-05T17:55:13Z"
     },
     {
       "planet": "game",
