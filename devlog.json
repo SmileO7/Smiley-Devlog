@@ -2,6 +2,76 @@
   "entries": [
     {
       "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Seitenfenster als Fenster-Spalte",
+      "date": "2026-12-29T17:47:39Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "breite Seitenspalte quetscht weder Startbild noch Chat",
+      "date": "2026-12-29T17:39:22Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Seitenfenster als Spalte mit Reiter-Kopf, ziehbarer Breite, Ganzansicht und Einklappen",
+      "date": "2026-12-29T17:30:06Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Projekt-Server aus der Vorschau starten",
+      "date": "2026-12-29T17:12:29Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "keine Vorschau fuer Laufwerk oder Benutzerordner",
+      "date": "2026-12-29T16:10:23Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Projekt-Server aus der Vorschau starten und stoppen",
+      "date": "2026-12-29T15:53:36Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Vorschau im Seitenfenster",
+      "date": "2026-12-29T15:37:06Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "Vorschau erscheint von selbst, sobald die Datei da ist",
+      "date": "2026-12-29T15:24:26Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Reiter Vorschau im Seitenfenster",
+      "date": "2026-12-29T15:18:12Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "Vorschau-Server fuer den Projektordner",
+      "date": "2026-12-29T15:10:12Z"
+    },
+    {
+      "planet": "assistent",
       "tag": "ci",
       "scope": null,
       "text": "Tests nur noch von Hand starten",
@@ -160,76 +230,6 @@
       "scope": null,
       "text": "HQ-Meilensteine im Chat",
       "date": "2026-12-28T20:42:10Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "HQ-Meilensteine im Chat anlegen und anzeigen",
-      "date": "2026-12-28T20:42:08Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "HQ-Projekte im Chat",
-      "date": "2026-12-28T20:13:17Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "HQ-Projekte im Chat einsehen und anlegen",
-      "date": "2026-12-28T20:13:16Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "ci",
-      "scope": null,
-      "text": "checkout und setup-node auf v7 (Node 24)",
-      "date": "2026-12-28T19:36:08Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "HQ-Aufgaben im Chat anlegen",
-      "date": "2026-12-28T19:26:41Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "HQ-Aufgaben im Chat anlegen, erst nach Klick auf die Karte",
-      "date": "2026-12-28T19:26:40Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "Ordnerauswahl aufgeraeumt und HQ-Aufgaben im Chat",
-      "date": "2026-12-28T18:20:29Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "HQ-Aufgaben im Chat lesen",
-      "date": "2026-12-28T18:20:14Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "Ordnerauswahl zeigt nur echte Projekte",
-      "date": "2026-12-28T17:11:24Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "Reiter im Seitenfenster waehlbar",
-      "date": "2026-12-28T16:20:31Z"
     },
     {
       "planet": "game",
