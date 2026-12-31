@@ -1,123 +1,403 @@
 {
   "entries": [
     {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "work",
+      "text": "remind about due tasks with a browser notification",
+      "date": "2026-12-30T22:59:02Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "work",
+      "text": "add optional due date to tasks",
+      "date": "2026-12-30T22:45:56Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "docs",
+      "scope": "plans",
+      "text": "mark plan 008 as deployed and tested",
+      "date": "2026-12-30T22:05:54Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "docs",
+      "scope": "plans",
+      "text": "mark plan 008 as done",
+      "date": "2026-12-30T21:49:20Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "firebase",
+      "text": "reserve freed shared project ids for the previous owner",
+      "date": "2026-12-30T21:49:20Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "docs",
+      "scope": "plans",
+      "text": "mark plan 007 as done",
+      "date": "2026-12-30T21:45:45Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "work",
+      "text": "allow closing the task dialog while a save is pending",
+      "date": "2026-12-30T21:45:45Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "docs",
+      "scope": "plans",
+      "text": "mark plan 006 as done",
+      "date": "2026-12-30T21:43:16Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "work",
+      "text": "keep other members' changes when saving",
+      "date": "2026-12-30T21:43:15Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "docs",
+      "scope": "plans",
+      "text": "mark plan 005 as done",
+      "date": "2026-12-30T21:41:22Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "chronik",
+      "text": "log one entry when a folder is deleted",
+      "date": "2026-12-30T21:41:21Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "docs",
+      "scope": "plans",
+      "text": "mark plan 004 as done",
+      "date": "2026-12-30T20:40:18Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "work",
+      "text": "keep unsaved file text and make the shared delete confirmation usable",
+      "date": "2026-12-30T20:40:18Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "docs",
+      "scope": "plans",
+      "text": "mark plan 003 as done",
+      "date": "2026-12-30T20:27:11Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "work",
+      "text": "edit projects and remove milestones",
+      "date": "2026-12-30T20:27:11Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "docs",
+      "scope": "plans",
+      "text": "add work audit plans 002-008",
+      "date": "2026-12-30T19:52:05Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "work",
+      "text": "show a message when project actions fail",
+      "date": "2026-12-30T19:52:05Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "dashboard",
+      "text": "show weekly summary card on home",
+      "date": "2026-12-30T19:16:33Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "dashboard",
+      "text": "add weekly summary logic",
+      "date": "2026-12-30T19:03:27Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "worker",
+      "text": "do not cache failed steam news and search responses",
+      "date": "2026-12-30T18:30:34Z"
+    },
+    {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "Seitenfenster als Fenster-Spalte",
-      "date": "2026-12-29T17:47:39Z"
+      "text": "trash for deleted chats",
+      "date": "2026-12-30T16:57:36Z"
     },
     {
       "planet": "assistent",
       "tag": "fix",
       "scope": null,
-      "text": "breite Seitenspalte quetscht weder Startbild noch Chat",
-      "date": "2026-12-29T17:39:22Z"
+      "text": "keep the trashed copy on a second delete, refresh the date on restore",
+      "date": "2026-12-30T16:56:25Z"
     },
     {
       "planet": "assistent",
       "tag": "feat",
       "scope": null,
-      "text": "Seitenfenster als Spalte mit Reiter-Kopf, ziehbarer Breite, Ganzansicht und Einklappen",
-      "date": "2026-12-29T17:30:06Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "Projekt-Server aus der Vorschau starten",
-      "date": "2026-12-29T17:12:29Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "keine Vorschau fuer Laufwerk oder Benutzerordner",
-      "date": "2026-12-29T16:10:23Z"
+      "text": "trash page to restore deleted chats",
+      "date": "2026-12-30T16:48:56Z"
     },
     {
       "planet": "assistent",
       "tag": "feat",
       "scope": null,
-      "text": "Projekt-Server aus der Vorschau starten und stoppen",
-      "date": "2026-12-29T15:53:36Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "Vorschau im Seitenfenster",
-      "date": "2026-12-29T15:37:06Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "Vorschau erscheint von selbst, sobald die Datei da ist",
-      "date": "2026-12-29T15:24:26Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Reiter Vorschau im Seitenfenster",
-      "date": "2026-12-29T15:18:12Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Vorschau-Server fuer den Projektordner",
-      "date": "2026-12-29T15:10:12Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "ci",
-      "scope": null,
-      "text": "Tests nur noch von Hand starten",
-      "date": "2026-12-29T14:28:56Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "HQ-Textdateien im Chat lesen",
-      "date": "2026-12-29T14:14:47Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "geteiltes Projekt nennt, dass Dateien nicht gelesen werden",
-      "date": "2026-12-29T14:04:55Z"
+      "text": "deleted chats go to a trash folder for 30 days",
+      "date": "2026-12-30T16:43:46Z"
     },
     {
       "planet": "assistent",
       "tag": "docs",
       "scope": null,
-      "text": "HQ-Textdateien im Chat",
-      "date": "2026-12-29T14:03:43Z"
+      "text": "design and plan for the chat trash",
+      "date": "2026-12-30T16:41:56Z"
     },
     {
       "planet": "assistent",
-      "tag": "feat",
+      "tag": "docs",
       "scope": null,
-      "text": "HQ-Textdateien im Chat lesen",
-      "date": "2026-12-29T13:59:21Z"
+      "text": "plan list shortened, history moved to plans/archiv/README.md",
+      "date": "2026-12-30T16:17:16Z"
     },
     {
       "planet": "assistent",
-      "tag": "feat",
+      "tag": "docs",
       "scope": null,
-      "text": "HQ-Textdateien eines Projekts abfragen",
-      "date": "2026-12-29T13:56:23Z"
+      "text": "plans 091 and 092, both done, in the archive",
+      "date": "2026-12-30T16:10:36Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "Status eigener Gaming-Sessions ändern",
-      "date": "2026-12-29T13:43:31Z"
+      "text": "geloeschter Suchtreffer verschwindet sofort",
+      "date": "2026-12-30T16:03:11Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "veralteter Stand ueberschreibt keine Live-Meldungen",
+      "date": "2026-12-30T16:03:11Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "einzeln geloeschter Suchtreffer verschwindet sofort",
+      "date": "2026-12-30T15:36:55Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "alte /state-Antwort ueberschreibt keine neueren Live-Meldungen",
+      "date": "2026-12-30T15:26:46Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Lautstaerke der Stimme",
+      "date": "2026-12-30T02:12:50Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "a volume setting for everything Smiley says",
+      "date": "2026-12-30T02:12:50Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Smiley sagt von selbst etwas",
+      "date": "2026-12-30T01:52:49Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "optionally speak the greeting and the finished or approval hints",
+      "date": "2026-12-30T01:52:49Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "test",
+      "scope": null,
+      "text": "give the test browser its own temp folder so it leaves nothing behind",
+      "date": "2026-12-30T01:23:44Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Mehrfachauswahl fuer Chats",
+      "date": "2026-12-30T00:41:09Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "select several chats to move into a folder or delete",
+      "date": "2026-12-30T00:41:09Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "list all page modules in the structure reference",
+      "date": "2026-12-30T00:08:01Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "move finished plans 087-090 to the archive",
+      "date": "2026-12-30T00:05:25Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Chat- und Ordner-Oberflaeche",
+      "date": "2026-12-29T23:47:01Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "floating chat and folder menu, drag chats into folders, coloured folders",
+      "date": "2026-12-29T23:47:01Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "fa485354 (Fehler im Antwortstrom der lokalen KI)",
+      "date": "2026-12-29T23:06:59Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Paket 5 (Kleinkram)",
+      "date": "2026-12-29T21:59:55Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "forget deleted dictation; no HQ token after sign-out; keep a local AI's partial answer; multiline skill descriptions; note skips builds and rounds",
+      "date": "2026-12-29T21:59:54Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Paket 4 (Sicherung und Vorschau)",
+      "date": "2026-12-29T21:34:52Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "snapshot despite locked files; say when the project folder is gone; seekable media in the preview",
+      "date": "2026-12-29T21:34:52Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "Paket 3 (Runde und Bauen)",
+      "date": "2026-12-29T20:30:42Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "keep the round's proposals and running state; a test time limit ends the whole process tree",
+      "date": "2026-12-29T20:30:42Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "media",
+      "text": "address review findings for links, offline saving and long input",
+      "date": "2026-12-29T15:03:11Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "media",
+      "text": "add home summary, palette entries and docs",
+      "date": "2026-12-29T14:55:34Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "media",
+      "text": "add media area with watchlist page",
+      "date": "2026-12-29T14:53:37Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "media",
+      "text": "add rules and firestore service",
+      "date": "2026-12-29T14:50:18Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "feat",
+      "scope": "media",
+      "text": "add media types and helpers",
+      "date": "2026-12-29T14:48:36Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "settings",
+      "text": "make data export work and read from server",
+      "date": "2026-12-29T14:48:00Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "docs",
+      "scope": "media",
+      "text": "add design and implementation plan",
+      "date": "2026-12-29T14:47:32Z"
+    },
+    {
+      "planet": "hq",
+      "tag": "fix",
+      "scope": "auth",
+      "text": "offer logout on account error screen",
+      "date": "2026-12-29T14:14:57Z"
     },
     {
       "planet": "hq",
@@ -130,106 +410,8 @@
       "planet": "assistent",
       "tag": "feat",
       "scope": null,
-      "text": "Status eigener Gaming-Sessions aus dem Chat ändern",
-      "date": "2026-12-29T12:54:04Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "HQ-Sessions anlegen",
-      "date": "2026-12-29T12:40:21Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "docs",
-      "scope": "areas",
-      "text": "update register path in concept docs",
-      "date": "2026-12-29T12:35:34Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "refactor",
-      "scope": "areas",
-      "text": "move area register to shared",
-      "date": "2026-12-29T12:34:42Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "Ziel auf der Session-Karte beschriften",
-      "date": "2026-12-29T12:31:15Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "HQ-Sessions aus dem Chat anlegen",
-      "date": "2026-12-29T12:29:10Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "HQ-Sessions schreiben (Datenschicht)",
-      "date": "2026-12-29T12:24:35Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "docs",
-      "scope": null,
-      "text": "Entwurf HQ-Sessions anlegen",
-      "date": "2026-12-29T12:24:10Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "HQ-Gaming lesen",
-      "date": "2026-12-29T12:16:54Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "HQ-Gaming-Bereich im Chat lesen",
-      "date": "2026-12-29T12:16:53Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "HQ-Meilensteine abhaken",
-      "date": "2026-12-28T22:13:56Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "HQ-Meilensteine im Chat abhaken und wieder öffnen",
-      "date": "2026-12-28T22:13:55Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "HQ-Aufgabenstatus im Chat",
-      "date": "2026-12-28T21:32:48Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "Status eigener HQ-Aufgaben im Chat ändern",
-      "date": "2026-12-28T21:32:48Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "HQ-Meilensteine im Chat",
-      "date": "2026-12-28T20:42:10Z"
+      "text": "show errors a local AI reports inside the answer stream (proposal fa485354)",
+      "date": "2026-12-29T12:11:03Z"
     },
     {
       "planet": "game",
@@ -293,139 +475,6 @@
       "scope": null,
       "text": "Devlog-Skript und GitHub Action",
       "date": "2026-12-15T18:01:41Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "docs",
-      "scope": "architecture",
-      "text": "add architecture diagram to README and docs",
-      "date": "2026-12-09T20:43:25Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "fix",
-      "scope": "settings",
-      "text": "compact settings tabs on mobile and keep the active tab in view",
-      "date": "2026-12-09T20:35:03Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "refactor",
-      "scope": "gaming",
-      "text": "drop unused exports of achievement constants and status type",
-      "date": "2026-12-09T20:35:03Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "fix",
-      "scope": "ui",
-      "text": "loading state on reload buttons, keep feed address on error, disable active session status buttons",
-      "date": "2026-12-09T16:24:19Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "feat",
-      "scope": "news",
-      "text": "include the Steam wishlist in the news alerts",
-      "date": "2026-12-09T16:20:09Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "docs",
-      "scope": "news",
-      "text": "document feed management, Steam wishlist deals and settings changes",
-      "date": "2026-12-09T16:17:27Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "feat",
-      "scope": "settings",
-      "text": "add Steam link tab, danger zone and move news notifications to areas",
-      "date": "2026-12-09T16:06:12Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "fix",
-      "scope": "gaming",
-      "text": "show the wishlist checkbox inline instead of as a wide text field",
-      "date": "2026-12-09T15:51:24Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "feat",
-      "scope": "news",
-      "text": "show deals as grouped cards in a grid",
-      "date": "2026-12-09T15:48:19Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "feat",
-      "scope": "news",
-      "text": "show prices for the Steam wishlist in the deals tab",
-      "date": "2026-12-09T15:41:48Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "feat",
-      "scope": "worker",
-      "text": "add /steam/wishlist and price lookup by Steam app id",
-      "date": "2026-12-09T15:41:47Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "fix",
-      "scope": "news",
-      "text": "give the gaming manage block its own panel background",
-      "date": "2026-12-09T15:33:17Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "feat",
-      "scope": "news",
-      "text": "move game assignment into a collapsible block above the gaming news list",
-      "date": "2026-12-09T15:30:59Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "refactor",
-      "scope": "news",
-      "text": "merge feed management and suggestions into one collapsible block",
-      "date": "2026-12-09T15:25:12Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "feat",
-      "scope": "news",
-      "text": "suggest curated feeds that can be subscribed with one click",
-      "date": "2026-12-09T15:23:33Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "feat",
-      "scope": "news",
-      "text": "move feed management above the list as a collapsible block",
-      "date": "2026-12-09T15:17:06Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "fix",
-      "scope": "knowledge",
-      "text": "remove duplicate placeholder option in the card subject select",
-      "date": "2026-12-09T15:06:25Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "fix",
-      "scope": "news",
-      "text": "limit unread count and mark-all-read to the selected feed",
-      "date": "2026-12-09T15:06:24Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "refactor",
-      "scope": "work",
-      "text": "focusable markdown preview, matching storage look, shared download helper",
-      "date": "2026-12-09T14:12:09Z"
     },
     {
       "planet": "game",
@@ -554,41 +603,6 @@
       "date": "2026-12-09T09:08:31Z"
     },
     {
-      "planet": "hq",
-      "tag": "fix",
-      "scope": "work",
-      "text": "keep long task titles inside the storage editor",
-      "date": "2026-12-08T23:17:13Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "fix",
-      "scope": "work",
-      "text": "clearer preview toggle, wrapping dialog footer, safer download names",
-      "date": "2026-12-08T20:33:38Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "feat",
-      "scope": "work",
-      "text": "add markdown preview and download to text files",
-      "date": "2026-12-08T20:27:47Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "refactor",
-      "scope": "knowledge",
-      "text": "move markdown view to shared ui",
-      "date": "2026-12-08T20:23:58Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "feat",
-      "scope": "work",
-      "text": "add text file name and download helpers",
-      "date": "2026-12-08T20:22:53Z"
-    },
-    {
       "planet": "game",
       "tag": "fix",
       "scope": null,
@@ -692,13 +706,6 @@
       "scope": null,
       "text": "design and plan for merging d3-companion",
       "date": "2026-12-05T18:46:36Z"
-    },
-    {
-      "planet": "hq",
-      "tag": "fix",
-      "scope": "chronik",
-      "text": "accept slow/fast device clocks, log task and project edits",
-      "date": "2026-12-05T18:06:19Z"
     },
     {
       "planet": "game",
