@@ -4,211 +4,211 @@
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "no chats dot for hidden chats",
-      "date": "2027-01-01T09:41:15Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "no chats dot for chats the list hides",
-      "date": "2027-01-01T09:31:45Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "full-context hint at the input bar",
-      "date": "2027-01-01T09:29:00Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "show the full-context hint at the input bar",
-      "date": "2027-01-01T09:24:37Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "limit bars stay when they show more",
-      "date": "2027-01-01T09:21:24Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "keep the limit bars when they show more than the input bar",
-      "date": "2027-01-01T09:14:26Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "dot on the chats button",
-      "date": "2027-01-01T08:35:04Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "dot on the chats button for other chats",
-      "date": "2027-01-01T08:22:47Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "underline changed settings",
-      "date": "2027-01-01T07:22:07Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "underline settings that differ from the default",
-      "date": "2027-01-01T07:09:59Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "one set of limits",
-      "date": "2027-01-01T06:58:53Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "one set of limits while the bar shows them",
-      "date": "2027-01-01T06:58:37Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "quiet settings line",
-      "date": "2027-01-01T06:51:56Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "settings as a quiet line below the input card",
-      "date": "2027-01-01T06:48:29Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "plus menu",
-      "date": "2027-01-01T06:38:33Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "rarely used buttons in the \"+\" menu",
-      "date": "2027-01-01T06:38:15Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "one input card",
-      "date": "2027-01-01T06:20:12Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "values bar as the top of the input card",
-      "date": "2027-01-01T06:16:12Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "bar without price",
-      "date": "2027-01-01T06:01:45Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "drop the price from the bar above the input",
-      "date": "2027-01-01T06:01:13Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "remember the chat list like the side window",
-      "date": "2027-01-01T05:42:10Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "keep the chat list beside a chat once opened",
-      "date": "2027-01-01T05:39:53Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "merge",
-      "scope": null,
-      "text": "calm chat view",
-      "date": "2027-01-01T05:28:20Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "fix",
-      "scope": null,
-      "text": "keep the list button off the full-size side window, centre the title",
-      "date": "2027-01-01T05:28:01Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "test",
-      "scope": null,
-      "text": "open the side window only where the page buttons are measured beside it",
-      "date": "2027-01-01T05:11:16Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "fold the side window until asked for",
-      "date": "2027-01-01T05:05:50Z"
-    },
-    {
-      "planet": "assistent",
-      "tag": "feat",
-      "scope": null,
-      "text": "close the chat list beside an open chat",
-      "date": "2027-01-01T04:46:55Z"
+      "text": "runs and queued messages in a module of their own",
+      "date": "2027-01-02T05:54:29Z"
     },
     {
       "planet": "assistent",
       "tag": "docs",
       "scope": null,
-      "text": "plan for the calm chat view",
-      "date": "2027-01-01T04:30:24Z"
+      "text": "where the state of runs lives",
+      "date": "2027-01-02T05:52:12Z"
     },
     {
       "planet": "assistent",
-      "tag": "docs",
+      "tag": "refactor",
       "scope": null,
-      "text": "design for the calm chat view",
-      "date": "2027-01-01T04:29:50Z"
+      "text": "the page changes runs and queued messages only through lauf.js",
+      "date": "2027-01-02T05:50:59Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "refactor",
+      "scope": null,
+      "text": "the state of runs and queued messages as a module of its own, not used yet",
+      "date": "2027-01-02T05:37:06Z"
     },
     {
       "planet": "assistent",
       "tag": "merge",
       "scope": null,
-      "text": "orbit start screen",
-      "date": "2027-01-01T04:20:25Z"
+      "text": "a run started during the reload stays running",
+      "date": "2027-01-02T05:33:26Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "a message sent while the last answer is still being reloaded stays running",
+      "date": "2027-01-02T05:31:41Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "two gaps in the delete warning",
+      "date": "2027-01-02T04:55:10Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "the delete warning catches -WhatIf:$false and files without an ending",
+      "date": "2027-01-02T04:52:47Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "chats are read ahead in small steps",
+      "date": "2027-01-02T04:29:32Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "chats are read ahead one file at a time, the search too",
+      "date": "2027-01-02T04:28:58Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "skills routes as a table",
+      "date": "2027-01-02T04:18:32Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "refactor",
+      "scope": null,
+      "text": "skills routes as a table, plugins and connectors share their handlers",
+      "date": "2027-01-02T04:16:35Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "the values bar has two fixed rows",
+      "date": "2027-01-02T03:32:26Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "the values bar stays one row while the context is unknown",
+      "date": "2027-01-02T03:16:49Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "the values bar has two fixed rows",
+      "date": "2027-01-02T03:10:45Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "\"back\" leads to where you were before",
+      "date": "2027-01-02T02:56:17Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "\"back\" leads to where you were before, not to the start screen",
+      "date": "2027-01-02T02:52:41Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "no automatic permission for build chats",
+      "date": "2027-01-02T02:34:47Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "say what a build chat may still run",
+      "date": "2027-01-02T02:33:53Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "build chats get no automatic permission from the dashboard",
+      "date": "2027-01-02T02:32:04Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "filter proposals by area and kind",
+      "date": "2027-01-02T02:20:00Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "filter proposals by area and kind",
+      "date": "2027-01-02T02:09:39Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "feat",
+      "scope": null,
+      "text": "proposals carry an area and a kind",
+      "date": "2027-01-02T02:01:07Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "name hidden chats before deleting",
+      "date": "2027-01-01T20:32:56Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "say how many ticked chats are out of sight before deleting",
+      "date": "2027-01-01T20:32:56Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "no permanent delete by double click",
+      "date": "2027-01-01T19:50:14Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "fix",
+      "scope": null,
+      "text": "a double click no longer deletes a chat for good",
+      "date": "2027-01-01T19:50:13Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "describe the current chat input",
+      "date": "2027-01-01T19:37:44Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "docs",
+      "scope": null,
+      "text": "describe the current chat input",
+      "date": "2027-01-01T19:37:43Z"
+    },
+    {
+      "planet": "assistent",
+      "tag": "merge",
+      "scope": null,
+      "text": "keep the focus when a row button goes",
+      "date": "2027-01-01T19:36:03Z"
     },
     {
       "planet": "hq",
